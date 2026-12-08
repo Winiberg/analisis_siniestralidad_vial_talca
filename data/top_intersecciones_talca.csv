@@ -1,11 +1,1583 @@
-INTERSECCION,NOMBRE_ZONA,Latitud,Longitud,Total_Siniestros,Fallecidos,Graves,Severidad_ISA,Ranking
-21 ORIENTE & SAN MIGUEL,Zona Suroriente - Carlos Trupp (30 Oriente / 8 Sur),-35.43218165,-71.63653743,45,1,1,41,1
-SAN MIGUEL & 21 ORIENTE,Zona Suroriente - Carlos Trupp (30 Oriente / 8 Sur),-35.43218165,-71.63653743,35,0,1,37,2
-SAN MIGUEL & 23 ORIENTE,Zona Suroriente - Carlos Trupp (30 Oriente / 8 Sur),-35.43278973,-71.63424759,28,0,3,35,3
-SAN MIGUEL,Zona Suroriente - Carlos Trupp (30 Oriente / 8 Sur),-35.43444039,-71.630407,23,1,2,31,4
-LIRCAY,Zona Norte (Alameda Norte / Av. Lircay),-35.40734539,-71.64636672,29,0,4,29,5
-18 SUR & 6 PONIENTE,Zona Suroriente - Las Colines (16 Sur / 5 Oriente),-35.447853,-71.664261,7,2,0,29,6
-CIRCUNVALACION & 12 NORTE,Zona Norte (Alameda Norte / Av. Lircay),-35.413565,-71.652167,18,1,1,27,7
-SAN MIGUEL & 34 ORIENTE,Zona Suroriente - Carlos Trupp (30 Oriente / 8 Sur),-35.43651828,-71.62279708,18,0,2,26,8
-17 ORIENTE & 3 1/2 SUR,Zona Pericentro (Terminal / Hospital / Ruta 5),-35.432076,-71.642167,1,1,2,26,9
-CIRCUNVALACION & 4 NORTE,Zona Pericentro (Terminal / Hospital / Ruta 5),-35.424129,-71.648025,25,0,1,25,10
+Ranking,INTERSECCION,NOMBRE_ZONA,Siniestros,Fallecidos,Graves,Severidad_ISA
+1,21 ORIENTE & SAN MIGUEL,Macrozona Suroriente / Las Rastras,80,1,2,78
+2,4 NORTE & CIRCUNVALACION,Macrozona Centro / Casco Histórico,38,1,1,40
+3,12 ORIENTE & 8 SUR,Macrozona Centro / Casco Histórico,15,1,1,39
+4,ALAMEDA BERNARDO O'HIGGINS & CIRCUNVALACION,Macrozona Surponiente / Av. Colín,13,0,5,39
+5,30 ORIENTE & SAN MIGUEL,Macrozona Suroriente / Las Rastras,52,0,2,37
+6,23 ORIENTE & SAN MIGUEL,Macrozona Suroriente / Las Rastras,31,0,3,36
+7,SAN MIGUEL,Macrozona Suroriente / Las Rastras,30,1,2,36
+8,19 NORTE & LIRCAY,Macrozona Norte / Acceso Lircay,27,0,1,36
+9,14 ORIENTE & 2 NORTE,Macrozona Centro / Casco Histórico,36,0,0,35
+10,12 NORTE & CIRCUNVALACION,Macrozona Norte / Acceso Lircay,24,1,1,35
+11,2 NORTE & 20 ORIENTE,Macrozona Suroriente / Las Rastras,31,0,0,31
+12,18 SUR & 6 PONIENTE,Macrozona Surponiente / Av. Colín,9,2,0,30
+13,LIRCAY,Macrozona Norte / Acceso Lircay,29,0,4,29
+14,12 NORTE & LIRCAY,Macrozona Norte / Acceso Lircay,20,0,0,29
+15,26 SUR & IGNACIO CARRERA PINTO,Macrozona Surponiente / Av. Colín,15,1,1,28
+16,30 ORIENTE & 8 SUR,Macrozona Suroriente / Las Rastras,30,1,0,27
+17,31 ORIENTE & 8 SUR,Macrozona Suroriente / Las Rastras,21,0,3,27
+18,13 ORIENTE & 2 NORTE,Macrozona Centro / Casco Histórico,10,1,2,27
+19,17 ORIENTE & 3 1/2 SUR,Macrozona Suroriente / Las Rastras,3,1,2,27
+20,34 ORIENTE & SAN MIGUEL,Macrozona Suroriente / Las Rastras,18,0,2,26
+21,1 NORTE & 6 ORIENTE,Macrozona Centro / Casco Histórico,15,0,2,23
+22,32 ORIENTE & 4 SUR,Macrozona Suroriente / Las Rastras,6,1,1,21
+23,5 ORIENTE & ALAMEDA BERNARDO O'HIGGINS,Macrozona Centro / Casco Histórico,6,1,1,21
+24,1 SUR & 14 ORIENTE,Macrozona Centro / Casco Histórico,13,0,0,20
+25,3 NORTE & 6 ORIENTE,Macrozona Surponiente / Av. Colín,13,0,0,20
+26,18 SUR & IGNACIO CARRERA PINTO,Macrozona Surponiente / Av. Colín,11,0,2,20
+27,14 NORTE & CIRCUNVALACION,Macrozona Norte / Acceso Lircay,9,0,2,20
+28,8 SUR & IGNACIO CARRERA PINTO,Macrozona Surponiente / Av. Colín,8,0,3,20
+29,1 SUR & PADRE GUIDO LEBRET,Macrozona Centro / Casco Histórico,4,1,0,20
+30,3 PONIENTE & MONSEÑOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,2,2,0,20
+31,14 ORIENTE & 8 SUR,Macrozona Suroriente / Las Rastras,16,0,1,19
+32,14 NORTE & 5 ORIENTE,Macrozona Norte / Acceso Lircay,13,0,2,19
+33,14 PONIENTE & 20 SUR,Macrozona Surponiente / Av. Colín,9,0,0,19
+34,1 PONIENTE & 18 SUR,Macrozona Surponiente / Av. Colín,4,1,1,19
+35,18 ORIENTE & 2 NORTE,Macrozona Suroriente / Las Rastras,26,0,1,18
+36,5 ORIENTE & CIRCUNVALACION,Macrozona Centro / Casco Histórico,15,0,1,18
+37,1 ORIENTE & 16 SUR,Macrozona Surponiente / Av. Colín,11,0,2,18
+38,29 SUR & IGNACIO CARRERA PINTO,Macrozona Surponiente / Av. Colín,11,0,2,18
+39,12 SUR & 6 ORIENTE,Macrozona Surponiente / Av. Colín,7,0,2,18
+40,5 ORIENTE & 5 SUR,Macrozona Centro / Casco Histórico,6,0,2,18
+41,LAS RASTRAS & SAN MIGUEL,Macrozona Suroriente / Las Rastras,15,0,1,17
+42,4 NORTE & 6 ORIENTE,Macrozona Centro / Casco Histórico,13,0,0,17
+43,2 NORTE,Macrozona Suroriente / Las Rastras,19,0,1,16
+44,21 ORIENTE & 8 SUR,Macrozona Suroriente / Las Rastras,18,0,2,16
+45,2 NORTE & 21 ORIENTE,Macrozona Suroriente / Las Rastras,16,0,2,16
+46,1 NORTE,Macrozona Centro / Casco Histórico,13,1,1,16
+47,BERNARDO O'HIGGINS & SALVADOR ALLENDE,Macrozona Centro / Casco Histórico,12,0,2,16
+48,4 ORIENTE & 5 SUR,Macrozona Centro / Casco Histórico,10,0,1,16
+49,17 ORIENTE & 3 SUR,Macrozona Suroriente / Las Rastras,5,0,1,16
+50,CIRCUNVALACION NORTE & LIRCAY,Macrozona Centro / Casco Histórico,4,1,0,16
+51,BERNARDO O'HIGGINS & CIRCUNVALACION,Macrozona Surponiente / Av. Colín,13,0,1,15
+52,27 ORIENTE & 8 SUR,Macrozona Suroriente / Las Rastras,11,1,0,15
+53,CIRCUNVALACION & HUILLIBORGOA,Macrozona Centro / Casco Histórico,9,0,2,15
+54,1 ORIENTE & 4 SUR,Macrozona Centro / Casco Histórico,6,0,0,15
+55,2 1/2 NORTE & 22 ORIENTE,Macrozona Suroriente / Las Rastras,4,0,2,15
+56,27 SUR & IGNACIO CARRERA PINTO,Macrozona Surponiente / Av. Colín,4,1,1,15
+57,3 1/2 NORTE & 7 ORIENTE,Macrozona Centro / Casco Histórico,2,0,2,15
+58,3 SUR & 6 ORIENTE,Macrozona Centro / Casco Histórico,15,0,1,14
+59,2 NORTE & 3 ORIENTE,Macrozona Centro / Casco Histórico,14,0,1,14
+60,4 NORTE & 4 ORIENTE,Macrozona Centro / Casco Histórico,9,0,2,14
+61,6 NORTE & CANCHA RAYADA,Macrozona Centro / Casco Histórico,7,0,2,14
+62,CIRCUNVALACION,Macrozona Centro / Casco Histórico,6,1,0,14
+63,13 NORTE & LIRCAY,Macrozona Norte / Acceso Lircay,5,0,2,14
+64,19 NORTE & 8 ORIENTE,Macrozona Norte / Acceso Lircay,3,0,1,14
+65,12 1/2 ORIENTE & 14 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,14
+66,1 NORTE & 12 ORIENTE,Macrozona Centro / Casco Histórico,20,0,1,13
+67,33 ORIENTE & 8 SUR,Macrozona Suroriente / Las Rastras,12,0,1,13
+68,10 NORTE & 23 ORIENTE,Macrozona Suroriente / Las Rastras,11,0,1,13
+69,2 NORTE & 6 ORIENTE,Macrozona Centro / Casco Histórico,11,0,1,13
+70,22 NORTE & 26 ORIENTE,Macrozona Norte / Acceso Lircay,8,0,1,13
+71,3 ORIENTE & 3 SUR,Macrozona Centro / Casco Histórico,8,0,0,13
+72,6 ORIENTE & BERNARDO O'HIGGINS,Macrozona Centro / Casco Histórico,8,0,1,13
+73,4 ORIENTE & MONSENOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,5,0,2,13
+74,1 ORIENTE & 26 SUR,Macrozona Surponiente / Av. Colín,4,0,2,13
+75,5 1/2 ORIENTE C & CIRCUNVALACION NORTE,Macrozona Norte / Acceso Lircay,3,1,0,13
+76,2 NORTE & 30 ORIENTE,Macrozona Suroriente / Las Rastras,24,0,0,12
+77,11 ORIENTE & 2 SUR,Macrozona Centro / Casco Histórico,14,0,2,12
+78,22 NORTE & 5 ORIENTE,Macrozona Norte / Acceso Lircay,8,0,1,12
+79,23 NORTE & 5 ORIENTE,Macrozona Norte / Acceso Lircay,8,0,1,12
+80,34 ORIENTE & 5 NORTE,Macrozona Suroriente / Las Rastras,8,0,0,12
+81,1 1/2 PONIENTE & 26 SUR,Macrozona Surponiente / Av. Colín,7,0,0,12
+82,18 SUR & 5 ORIENTE,Macrozona Surponiente / Av. Colín,6,0,1,12
+83,30 ORIENTE,Macrozona Suroriente / Las Rastras,31,0,0,11
+84,5 NORTE & CIRCUNVALACION,Macrozona Suroriente / Las Rastras,19,0,0,11
+85,4 SUR & 7 ORIENTE,Macrozona Centro / Casco Histórico,13,0,1,11
+86,10 ORIENTE & 3 NORTE,Macrozona Centro / Casco Histórico,12,0,0,11
+87,18 ORIENTE & 8 SUR,Macrozona Suroriente / Las Rastras,11,0,1,11
+88,5 SUR & 8 ORIENTE,Macrozona Centro / Casco Histórico,10,0,0,11
+89,5 SUR & 6 ORIENTE,Macrozona Centro / Casco Histórico,9,0,1,11
+90,10 ORIENTE & 4 SUR,Macrozona Centro / Casco Histórico,8,0,1,11
+91,1 NORTE & 4 ORIENTE,Macrozona Centro / Casco Histórico,7,0,0,11
+92,16 SUR & 9 ORIENTE,Macrozona Surponiente / Av. Colín,6,0,1,11
+93,21 1/2 NORTE & LIRCAY,Macrozona Norte / Acceso Lircay,6,0,1,11
+94,MONSENOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,6,0,2,11
+95,22 NORTE & LIRCAY,Macrozona Norte / Acceso Lircay,5,0,0,11
+96,4 ORIENTE & 6 NORTE,Macrozona Centro / Casco Histórico,5,1,0,11
+97,6 ORIENTE & 8 NORTE,Macrozona Centro / Casco Histórico,5,0,1,11
+98,2 PONIENTE & 26 SUR,Macrozona Surponiente / Av. Colín,2,1,0,11
+99,10 ORIENTE & 12 1/2 SUR,Macrozona Centro / Casco Histórico,1,1,0,11
+100,1 NORTE & 14 ORIENTE,Macrozona Centro / Casco Histórico,12,0,1,10
+101,32 ORIENTE & SAN MIGUEL,Macrozona Suroriente / Las Rastras,12,0,0,10
+102,18 ORIENTE & 5 SUR,Macrozona Suroriente / Las Rastras,11,0,0,10
+103,1 NORTE & 10 ORIENTE,Macrozona Centro / Casco Histórico,8,0,1,10
+104,19 NORTE,Macrozona Norte / Acceso Lircay,7,0,1,10
+105,2 NORTE & 3 PONIENTE,Macrozona Centro / Casco Histórico,7,0,0,10
+106,20 ORIENTE & 8 SUR,Macrozona Suroriente / Las Rastras,7,0,1,10
+107,10 NORTE & 5 ORIENTE,Macrozona Centro / Casco Histórico,6,0,0,10
+108,7 ORIENTE & ALAMEDA BERNARDO O'HIGGINS,Macrozona Centro / Casco Histórico,5,0,0,10
+109,2 NORTE & 32 ORIENTE,Macrozona Suroriente / Las Rastras,4,0,1,10
+110,18 ORIENTE & 3 1/2 SUR,Macrozona Suroriente / Las Rastras,3,0,2,10
+111,30 ORIENTE & CALLE OCHO SUR,Macrozona Suroriente / Las Rastras,1,1,0,10
+112,4 SUR & PRESIDENTE SALVADOR ALLENDE GOSSENS,Macrozona Centro / Casco Histórico,1,1,0,10
+113,CAMINO HUILLIBORGOA & LIRCAY,Macrozona Suroriente / Las Rastras,1,1,0,10
+114,CAMPUS SANTO TOMAS & CIRCUNVALACION,Macrozona Centro / Casco Histórico,1,0,2,10
+115,LIRCAY & PASO NIVEL RUTA 5 SUR,Macrozona Suroriente / Las Rastras,1,1,0,10
+116,EL ARENAL,Macrozona Centro / Casco Histórico,16,0,1,9
+117,12 ORIENTE & 2 NORTE,Macrozona Centro / Casco Histórico,15,0,1,9
+118,20 ORIENTE & ANDRES VACCARO,Macrozona Suroriente / Las Rastras,9,0,0,9
+119,5 ORIENTE & 6 NORTE,Macrozona Centro / Casco Histórico,9,0,0,9
+120,10 NORTE & LIRCAY,Macrozona Norte / Acceso Lircay,8,0,0,9
+121,13 SUR & IGNACIO CARRERA PINTO,Macrozona Surponiente / Av. Colín,8,0,0,9
+122,2 NORTE & 4 ORIENTE,Macrozona Centro / Casco Histórico,8,0,1,9
+123,CIRCUNVALACION & LIRCAY,Macrozona Suroriente / Las Rastras,8,0,0,9
+124,1 ORIENTE & 13 1/2 SUR,Macrozona Centro / Casco Histórico,7,0,0,9
+125,2 PONIENTE & 2 SUR,Macrozona Centro / Casco Histórico,7,0,0,9
+126,3 NORTE & 3 ORIENTE,Macrozona Surponiente / Av. Colín,7,0,1,9
+127,12 NORTE & 4 ORIENTE,Macrozona Norte / Acceso Lircay,6,0,0,9
+128,5 NORTE & LAS RASTRAS,Macrozona Suroriente / Las Rastras,6,0,1,9
+129,23 NORTE & LIRCAY,Macrozona Norte / Acceso Lircay,5,0,1,9
+130,11 NORTE & CIRCUNVALACION,Macrozona Norte / Acceso Lircay,4,0,1,9
+131,11 ORIENTE & 19 NORTE,Macrozona Norte / Acceso Lircay,4,0,1,9
+132,13 NORTE & 7 ORIENTE,Macrozona Norte / Acceso Lircay,4,0,1,9
+133,14 PONIENTE & 27 SUR,Macrozona Surponiente / Av. Colín,4,0,1,9
+134,5 NORTE & CANCHA RAYADA,Macrozona Centro / Casco Histórico,4,0,0,9
+135,2 ORIENTE & 5 NORTE,Macrozona Centro / Casco Histórico,3,0,0,9
+136,18 ORIENTE & 3 SUR,Macrozona Suroriente / Las Rastras,13,0,0,8
+137,20 NORTE & LIRCAY,Macrozona Norte / Acceso Lircay,12,0,0,8
+138,1 ORIENTE & 2 SUR,Macrozona Centro / Casco Histórico,9,0,0,8
+139,5 NORTE,Macrozona Suroriente / Las Rastras,9,0,1,8
+140,ALAMEDA BERNARDO O'HIGGINS & SALVADOR ALLENDE,Macrozona Centro / Casco Histórico,9,0,1,8
+141,6 ORIENTE & 9 NORTE,Macrozona Norte / Acceso Lircay,8,0,0,8
+142,10 ORIENTE & MONSENOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,7,0,1,8
+143,6 NORTE & 6 ORIENTE,Macrozona Centro / Casco Histórico,7,0,0,8
+144,1 NORTE & 2 ORIENTE,Macrozona Centro / Casco Histórico,5,0,1,8
+145,10 ORIENTE & 14 SUR,Macrozona Surponiente / Av. Colín,5,0,1,8
+146,3 SUR & 8 ORIENTE,Macrozona Centro / Casco Histórico,5,0,0,8
+147,4 ORIENTE & 4 SUR,Macrozona Centro / Casco Histórico,5,0,0,8
+148,5 ORIENTE & 7 NORTE,Macrozona Centro / Casco Histórico,5,0,1,8
+149,9 ORIENTE & BERNARDO O'HIGGINS,Macrozona Centro / Casco Histórico,5,0,1,8
+150,9 ORIENTE & MONSEÑOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,5,0,0,8
+151,CANAL DE LA LUZ & CIRCUNVALACION,Macrozona Centro / Casco Histórico,5,0,1,8
+152,3 ORIENTE & 9 NORTE,Macrozona Centro / Casco Histórico,4,0,0,8
+153,9 NORTE & CANCHA RAYADA,Macrozona Centro / Casco Histórico,3,0,1,8
+154,55 ORIENTE & SAN MIGUEL,Macrozona Suroriente / Las Rastras,2,0,0,8
+155,1 1/2 PONIENTE A & 18 SUR,Macrozona Surponiente / Av. Colín,1,0,0,8
+156,11 ORIENTE & 4 NORTE,Macrozona Centro / Casco Histórico,18,0,0,7
+157,8 SUR,Macrozona Suroriente / Las Rastras,15,0,0,7
+158,LAS RASTRAS,Macrozona Suroriente / Las Rastras,11,0,0,7
+159,3 SUR & 5 ORIENTE,Macrozona Centro / Casco Histórico,10,0,0,7
+160,30 ORIENTE & 4 SUR,Macrozona Suroriente / Las Rastras,9,0,0,7
+161,32 ORIENTE,Macrozona Suroriente / Las Rastras,9,0,0,7
+162,2 NORTE & 2 ORIENTE,Macrozona Centro / Casco Histórico,8,0,0,7
+163,1 SUR & 15 ORIENTE,Macrozona Centro / Casco Histórico,7,0,1,7
+164,14 ORIENTE & 5 SUR,Macrozona Centro / Casco Histórico,7,0,0,7
+165,18 ORIENTE & 6 NORTE,Macrozona Suroriente / Las Rastras,7,0,1,7
+166,32 ORIENTE & 5 NORTE,Macrozona Suroriente / Las Rastras,7,0,0,7
+167,5 ORIENTE & 9 NORTE,Macrozona Norte / Acceso Lircay,7,0,0,7
+168,1 1/2 PONIENTE & 18 SUR,Macrozona Surponiente / Av. Colín,6,0,0,7
+169,6 ORIENTE & COSTANERA,Macrozona Centro / Casco Histórico,6,0,0,7
+170,14 NORTE & 4 ORIENTE,Macrozona Norte / Acceso Lircay,5,0,0,7
+171,2 PONIENTE & BERNARDO O'HIGGINS,Macrozona Centro / Casco Histórico,5,0,0,7
+172,8 PONIENTE & IGNACIO CARRERA PINTO,Macrozona Surponiente / Av. Colín,5,0,1,7
+173,14 SUR & 2 PONIENTE,Macrozona Surponiente / Av. Colín,4,0,1,7
+174,21 NORTE & LIRCAY,Macrozona Norte / Acceso Lircay,4,0,0,7
+175,3 PONIENTE & ISIDORO DEL SOLAR,Macrozona Centro / Casco Histórico,4,0,1,7
+176,34 1/2 ORIENTE & 8 SUR,Macrozona Suroriente / Las Rastras,4,0,0,7
+177,5 NORTE & 9 ORIENTE,Macrozona Centro / Casco Histórico,4,0,1,7
+178,1 NORTE & 15 ORIENTE,Macrozona Centro / Casco Histórico,3,0,1,7
+179,3 NORTE & 8 ORIENTE,Macrozona Centro / Casco Histórico,3,0,0,7
+180,7 NORTE & SALVADOR ALLENDE,Macrozona Centro / Casco Histórico,3,0,1,7
+181,9 ORIENTE & CANCHA RAYADA,Macrozona Centro / Casco Histórico,3,0,1,7
+182,CIRCUNVALACION,Macrozona Suroriente / Las Rastras,3,0,1,7
+183,10 ORIENTE & 8 SUR,Macrozona Centro / Casco Histórico,2,0,0,7
+184,16 ORIENTE & 2 NORTE,Macrozona Suroriente / Las Rastras,2,0,0,7
+185,18 NORTE & 5 ORIENTE,Macrozona Norte / Acceso Lircay,2,0,1,7
+186,25 SUR & 6 1/2 PONIENTE,Macrozona Surponiente / Av. Colín,2,0,1,7
+187,31 1/2 ORIENTE A & 8 SUR,Macrozona Suroriente / Las Rastras,2,0,1,7
+188,51 ORIENTE & SAN MIGUEL,Macrozona Suroriente / Las Rastras,2,0,1,7
+189,3 ORIENTE & 6 SUR,Macrozona Centro / Casco Histórico,1,0,0,7
+190,18 ORIENTE & ANDRES VACCARO,Macrozona Suroriente / Las Rastras,12,0,0,6
+191,1 ORIENTE & 18 SUR,Macrozona Surponiente / Av. Colín,10,0,0,6
+192,1 NORTE & 7 ORIENTE,Macrozona Centro / Casco Histórico,9,0,0,6
+193,21 NORTE & 21 ORIENTE,Macrozona Norte / Acceso Lircay,9,0,0,6
+194,2 ORIENTE & 6 NORTE,Macrozona Centro / Casco Histórico,8,0,0,6
+195,2 SUR & 4 ORIENTE,Macrozona Centro / Casco Histórico,8,0,0,6
+196,3 ORIENTE & 7 NORTE,Macrozona Centro / Casco Histórico,8,0,0,6
+197,15 ORIENTE & 8 SUR,Macrozona Suroriente / Las Rastras,6,0,0,6
+198,2 SUR & 7 ORIENTE,Macrozona Centro / Casco Histórico,6,0,0,6
+199,5 SUR & 7 ORIENTE,Macrozona Centro / Casco Histórico,6,0,0,6
+200,10 SUR & 6 PONIENTE,Macrozona Surponiente / Av. Colín,5,0,0,6
+201,2 SUR & 3 PONIENTE,Macrozona Centro / Casco Histórico,5,0,0,6
+202,20 SUR & IGNACIO CARRERA PINTO,Macrozona Surponiente / Av. Colín,5,0,1,6
+203,31 ORIENTE,Macrozona Suroriente / Las Rastras,5,0,1,6
+204,7 ORIENTE & MONSEÑOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,5,0,1,6
+205,10 ORIENTE & 4 NORTE,Macrozona Centro / Casco Histórico,4,0,1,6
+206,4 ORIENTE & 5 NORTE,Macrozona Centro / Casco Histórico,4,0,1,6
+207,4 ORIENTE & BERNARDO O'HIGGINS,Macrozona Centro / Casco Histórico,4,0,1,6
+208,8 SUR & SALVADOR ALLENDE,Macrozona Centro / Casco Histórico,4,0,1,6
+209,10 ORIENTE & 5 SUR,Macrozona Centro / Casco Histórico,3,0,0,6
+210,10 ORIENTE & 7 NORTE,Macrozona Centro / Casco Histórico,3,0,0,6
+211,12 SUR & 30 ORIENTE,Macrozona Suroriente / Las Rastras,3,0,1,6
+212,14 SUR,Macrozona Surponiente / Av. Colín,3,0,1,6
+213,14 SUR & IGNACIO CARRERA PINTO,Macrozona Surponiente / Av. Colín,3,0,0,6
+214,18 NORTE & 7 ORIENTE,Macrozona Norte / Acceso Lircay,3,0,1,6
+215,27 SUR & COLIN,Macrozona Surponiente / Av. Colín,3,0,1,6
+216,30 ORIENTE & 5 SUR,Macrozona Suroriente / Las Rastras,3,0,1,6
+217,7 NORTE & 7 ORIENTE,Macrozona Centro / Casco Histórico,3,0,1,6
+218,1 PONIENTE & ALAMEDA BERNARDO O'HIGGINS,Macrozona Centro / Casco Histórico,2,0,0,6
+219,1 SUR & 16 ORIENTE,Macrozona Suroriente / Las Rastras,2,0,1,6
+220,10 1/2 SUR & 33 ORIENTE,Macrozona Suroriente / Las Rastras,2,0,1,6
+221,15 NORTE,Macrozona Norte / Acceso Lircay,2,0,1,6
+222,22 1/2 NORTE A & 5 ORIENTE,Macrozona Suroriente / Las Rastras,2,0,1,6
+223,30 1/2 ORIENTE & 8 SUR,Macrozona Suroriente / Las Rastras,2,0,1,6
+224,1 ORIENTE & 14 NORTE,Macrozona Norte / Acceso Lircay,1,0,1,6
+225,10 1/2 ORIENTE & PRESIDENTE SALVADOR ALLENDE GOSSENS,Macrozona Surponiente / Av. Colín,1,0,1,6
+226,11 ORIENTE & 8 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,6
+227,12 ORIENTE & 9 SUR,Macrozona Centro / Casco Histórico,1,0,1,6
+228,15 ORIENTE & 9 NORTE,Macrozona Norte / Acceso Lircay,1,0,1,6
+229,17 NORTE & CIRCUNVALACION,Macrozona Norte / Acceso Lircay,1,0,1,6
+230,20 NORTE & CIRCUNVALACION,Macrozona Suroriente / Las Rastras,1,0,1,6
+231,4 SUR & SALVADOR ALLENDE,Macrozona Centro / Casco Histórico,1,0,1,6
+232,"5 1/2 ORIENTE """"C"""" & CIRCUNVALACION",Macrozona Norte / Acceso Lircay,1,0,1,6
+233,ROTONDA NORTE,Macrozona Suroriente / Las Rastras,1,0,1,6
+234,32 ORIENTE & 8 SUR,Macrozona Suroriente / Las Rastras,12,0,0,5
+235,12 NORTE & 5 ORIENTE,Macrozona Norte / Acceso Lircay,11,0,0,5
+236,26 SUR & 8 PONIENTE,Macrozona Surponiente / Av. Colín,9,0,0,5
+237,3 NORTE & 7 ORIENTE,Macrozona Centro / Casco Histórico,9,0,0,5
+238,5 1/2 ORIENTE C & CIRCUNVALACION,Macrozona Norte / Acceso Lircay,9,0,0,5
+239,19 NORTE & 5 ORIENTE,Macrozona Norte / Acceso Lircay,8,0,0,5
+240,10 ORIENTE & 2 NORTE,Macrozona Centro / Casco Histórico,7,0,0,5
+241,11 ORIENTE & 14 NORTE,Macrozona Norte / Acceso Lircay,7,0,0,5
+242,2 NORTE & BERNARDO O'HIGGINS,Macrozona Suroriente / Las Rastras,7,0,0,5
+243,4 NORTE & 5 ORIENTE,Macrozona Centro / Casco Histórico,7,0,0,5
+244,5 ORIENTE & BERNARDO O'HIGGINS,Macrozona Centro / Casco Histórico,7,0,0,5
+245,1 SUR & 3 PONIENTE,Macrozona Centro / Casco Histórico,6,0,0,5
+246,14 NORTE & LIRCAY,Macrozona Norte / Acceso Lircay,6,0,0,5
+247,21 NORTE & 26 ORIENTE,Macrozona Norte / Acceso Lircay,6,0,0,5
+248,1 ORIENTE & MONSEÑOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,5,0,0,5
+249,4 SUR & 6 ORIENTE,Macrozona Centro / Casco Histórico,5,0,0,5
+250,ALAMEDA BERNARDO O'HIGGINS,Macrozona Centro / Casco Histórico,5,0,1,5
+251,11 ORIENTE & 17 NORTE,Macrozona Norte / Acceso Lircay,4,0,0,5
+252,1 PONIENTE & 5 NORTE,Macrozona Centro / Casco Histórico,3,0,0,5
+253,13 ORIENTE & 3 1/2 SUR,Macrozona Centro / Casco Histórico,3,0,1,5
+254,14 NORTE & 5 1/2 ORIENTE,Macrozona Norte / Acceso Lircay,3,0,0,5
+255,22 SUR & 9 ORIENTE,Macrozona Surponiente / Av. Colín,3,0,1,5
+256,3 PONIENTE & 4 NORTE,Macrozona Centro / Casco Histórico,3,0,0,5
+257,33 ORIENTE,Macrozona Suroriente / Las Rastras,3,0,1,5
+258,8 SUR & COLIN,Macrozona Surponiente / Av. Colín,3,0,0,5
+259,9 NORTE & LAS RASTRAS,Macrozona Suroriente / Las Rastras,3,0,0,5
+260,CANAL DE LA LUZ & CIRCUNVALACION NORTE,Macrozona Centro / Casco Histórico,3,0,0,5
+261,1 NORTE & 1 Y 2 ORIENTE,Macrozona Centro / Casco Histórico,2,0,1,5
+262,1 ORIENTE & 21 SUR,Macrozona Surponiente / Av. Colín,2,0,1,5
+263,1 ORIENTE & PIDUCO SUR,Macrozona Surponiente / Av. Colín,2,0,1,5
+264,1 SUR & 23 ORIENTE,Macrozona Suroriente / Las Rastras,2,0,1,5
+265,10 NORTE & 21 ORIENTE,Macrozona Suroriente / Las Rastras,2,0,1,5
+266,10 SUR & 21 ORIENTE,Macrozona Suroriente / Las Rastras,2,0,1,5
+267,11 ORIENTE & 5 SUR,Macrozona Centro / Casco Histórico,2,0,1,5
+268,12 NORTE & 2 1/2 PONIENTE,Macrozona Norte / Acceso Lircay,2,0,1,5
+269,12 ORIENTE & MONSEÑOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,2,0,1,5
+270,12 SUR & 27 ORIENTE,Macrozona Suroriente / Las Rastras,2,0,1,5
+271,13 SUR & 30 ORIENTE,Macrozona Suroriente / Las Rastras,2,0,0,5
+272,14 NORTE & 7 ORIENTE,Macrozona Norte / Acceso Lircay,2,0,1,5
+273,14 ORIENTE & 9 SUR,Macrozona Suroriente / Las Rastras,2,0,0,5
+274,17 NORTE,Macrozona Norte / Acceso Lircay,2,0,1,5
+275,18 NORTE & 8 1/2 ORIENTE A,Macrozona Norte / Acceso Lircay,2,0,1,5
+276,21 SUR,Macrozona Surponiente / Av. Colín,2,0,0,5
+277,5 NORTE & CANAL DE LA LUZ,Macrozona Centro / Casco Histórico,2,0,1,5
+278,ESTACIONAMIENTOS SUPERMERCADO ACUENTA,Macrozona Centro / Casco Histórico,2,0,1,5
+279,1 NORTE & 1 Y 2 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,1,5
+280,1 ORIENTE & 3 SUR,Macrozona Centro / Casco Histórico,1,0,1,5
+281,10 NORTE & 23 ORIENTE A,Macrozona Suroriente / Las Rastras,1,0,1,5
+282,11 ORIENTE & 6 SUR,Macrozona Centro / Casco Histórico,1,0,1,5
+283,12 NORTE & 7 1/2 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,1,5
+284,12 SUR & 9 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,1,5
+285,15 NORTE & CIRCUNVALACION,Macrozona Norte / Acceso Lircay,1,0,1,5
+286,15 ORIENTE & 17 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,5
+287,15 SUR & 9 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,1,5
+288,17 NORTE & 4 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,1,5
+289,2 NORTE & 38 ORIENTE,Macrozona Centro / Casco Histórico,1,0,1,5
+290,2 NORTE & ISIDOR0 DEL SOLAR,Macrozona Centro / Casco Histórico,1,0,1,5
+291,20 NORTE B & 6 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,1,5
+292,21 NORTE & 23 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,1,5
+293,23 ORIENTE & 4 NORTE,Macrozona Suroriente / Las Rastras,1,0,1,5
+294,25 1/2 SUR B & 4 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,5
+295,26 1/2 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,5
+296,29 ORIENTE & 8 SUR,Macrozona Suroriente / Las Rastras,1,0,1,5
+297,3 ORIENTE & 9 ORIENTE,Macrozona Centro / Casco Histórico,1,0,1,5
+298,3 PONIENTE & MONSENOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,1,0,1,5
+299,3 SUR & 8 PONIENTE,Macrozona Centro / Casco Histórico,1,0,0,5
+300,31 ORIENTE & COSTANERA,Macrozona Suroriente / Las Rastras,1,0,1,5
+301,32 ORIENTE & 7 SUR,Macrozona Suroriente / Las Rastras,1,0,1,5
+302,"33 ORIENTE """"C"""" & 8 SUR",Macrozona Suroriente / Las Rastras,1,0,1,5
+303,4 NORTE & ISIDORO DEL SOLAR,Macrozona Centro / Casco Histórico,1,0,1,5
+304,6 ORIENTE & 8 1/2 SUR,Macrozona Centro / Casco Histórico,1,0,1,5
+305,6SUR & CIRCUNVALACION TREINTA ORIENTE,Macrozona Suroriente / Las Rastras,1,0,1,5
+306,9 1/2 SUR,Macrozona Suroriente / Las Rastras,1,0,1,5
+307,9 NORTE & CIRCUNVALACION,Macrozona Suroriente / Las Rastras,1,0,0,5
+308,CAMINO LA VIÑA & LAS RASTRAS,Macrozona Suroriente / Las Rastras,1,0,0,5
+309,LIRCAY & SAN VALENTIN,Macrozona Norte / Acceso Lircay,1,0,1,5
+310,18 ORIENTE & 7 NORTE,Macrozona Suroriente / Las Rastras,22,0,0,4
+311,1 NORTE & 8 ORIENTE,Macrozona Centro / Casco Histórico,12,0,0,4
+312,1 SUR & 9 ORIENTE,Macrozona Centro / Casco Histórico,11,0,0,4
+313,4 NORTE & 8 ORIENTE,Macrozona Centro / Casco Histórico,11,0,0,4
+314,1 NORTE & 1 ORIENTE,Macrozona Centro / Casco Histórico,9,0,0,4
+315,5 ORIENTE & 8 NORTE,Macrozona Centro / Casco Histórico,9,0,0,4
+316,1 NORTE & PRESIDENTE SALVADOR ALLENDE GOSSENS,Macrozona Centro / Casco Histórico,8,0,0,4
+317,10 ORIENTE & 2 SUR,Macrozona Centro / Casco Histórico,7,0,0,4
+318,2 NORTE & SALVADOR ALLENDE,Macrozona Centro / Casco Histórico,6,0,0,4
+319,3 ORIENTE & 5 SUR,Macrozona Centro / Casco Histórico,6,0,0,4
+320,11 ORIENTE & CANCHA RAYADA,Macrozona Centro / Casco Histórico,5,0,0,4
+321,18 SUR & 4 PONIENTE,Macrozona Surponiente / Av. Colín,5,0,0,4
+322,5 ORIENTE,Macrozona Norte / Acceso Lircay,5,0,0,4
+323,1 ORIENTE & 6 NORTE,Macrozona Centro / Casco Histórico,4,0,0,4
+324,1 SUR & LAS RASTRAS,Macrozona Suroriente / Las Rastras,4,0,0,4
+325,14 SUR & 4 PONIENTE,Macrozona Surponiente / Av. Colín,4,0,0,4
+326,2 NORTE & 5 ORIENTE,Macrozona Centro / Casco Histórico,4,0,0,4
+327,2 SUR & 9 ORIENTE,Macrozona Centro / Casco Histórico,4,0,0,4
+328,3 ORIENTE & 6 NORTE,Macrozona Centro / Casco Histórico,4,0,0,4
+329,6 NORTE & 9 1/2 ORIENTE,Macrozona Centro / Casco Histórico,4,0,0,4
+330,10 SUR & 30 ORIENTE,Macrozona Suroriente / Las Rastras,3,0,0,4
+331,15 ORIENTE & 3 SUR,Macrozona Suroriente / Las Rastras,3,0,0,4
+332,5 NORTE & 5 ORIENTE,Macrozona Centro / Casco Histórico,3,0,0,4
+333,5 ORIENTE & MONSEÑOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,3,0,0,4
+334,11 ORIENTE & 7 SUR,Macrozona Centro / Casco Histórico,2,0,0,4
+335,2 ORIENTE & DOCTOR JUAN SAAVEDRA,Macrozona Centro / Casco Histórico,2,0,0,4
+336,3 PONIENTE,Macrozona Centro / Casco Histórico,2,0,0,4
+337,9 NORTE & PRESIDENTE SALVADOR ALLENDE GOSSENS,Macrozona Norte / Acceso Lircay,2,0,0,4
+338,CAMINO HUILLIBORGOA,Macrozona Suroriente / Las Rastras,2,0,0,4
+339,CIRCUNVALACION NORTE & HUILLIBORGOA,Macrozona Norte / Acceso Lircay,2,0,0,4
+340,PUERTAS NEGRAS,Macrozona Suroriente / Las Rastras,2,0,0,4
+341,1 PONIENTE & 5 SUR,Macrozona Centro / Casco Histórico,1,0,0,4
+342,13 SUR & 8 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,4
+343,14 NORTE & 14 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,4
+344,18 ORIENTE & 7 Y 8 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,4
+345,19 ORIENTE & LIRCAY,Macrozona Norte / Acceso Lircay,1,0,0,4
+346,21 NORTE & SAN MIGUEL,Macrozona Suroriente / Las Rastras,1,0,0,4
+347,5 1/2 ORIENTE G & CIRCUNVALACION,Macrozona Norte / Acceso Lircay,1,0,0,4
+348,5 NORTE & CIRCUNVALACION NORTE,Macrozona Norte / Acceso Lircay,1,0,0,4
+349,5 ORIENTE & 6 SUR,Macrozona Centro / Casco Histórico,1,0,0,4
+350,CASERIO LIRCAY,Macrozona Norte / Acceso Lircay,1,0,0,4
+351,1 NORTE & 11 ORIENTE,Macrozona Centro / Casco Histórico,18,0,0,3
+352,2 NORTE & 23 ORIENTE,Macrozona Suroriente / Las Rastras,14,0,0,3
+353,2 NORTE & 22 ORIENTE,Macrozona Suroriente / Las Rastras,9,0,0,3
+354,2 NORTE & 24 ORIENTE,Macrozona Suroriente / Las Rastras,9,0,0,3
+355,1 ORIENTE & 12 SUR,Macrozona Surponiente / Av. Colín,8,0,0,3
+356,13 ORIENTE & 3 SUR,Macrozona Centro / Casco Histórico,8,0,0,3
+357,1 SUR & 18 ORIENTE,Macrozona Suroriente / Las Rastras,6,0,0,3
+358,17 NORTE & 20 ORIENTE,Macrozona Suroriente / Las Rastras,6,0,0,3
+359,2 NORTE & CIRCUNVALACION,Macrozona Suroriente / Las Rastras,6,0,0,3
+360,1 NORTE & 17 ORIENTE,Macrozona Suroriente / Las Rastras,5,0,0,3
+361,1 NORTE & SALVADOR ALLENDE,Macrozona Centro / Casco Histórico,5,0,0,3
+362,10 ORIENTE & 9 NORTE,Macrozona Norte / Acceso Lircay,5,0,0,3
+363,14 ORIENTE & 6 NORTE,Macrozona Centro / Casco Histórico,5,0,0,3
+364,19 NORTE & CIRCUNVALACION,Macrozona Norte / Acceso Lircay,5,0,0,3
+365,2 SUR & 23 ORIENTE,Macrozona Suroriente / Las Rastras,5,0,0,3
+366,2 SUR & 3 ORIENTE,Macrozona Centro / Casco Histórico,5,0,0,3
+367,5 NORTE & 6 ORIENTE,Macrozona Centro / Casco Histórico,5,0,0,3
+368,16 ORIENTE & 3 SUR,Macrozona Suroriente / Las Rastras,4,0,0,3
+369,2 ORIENTE & 4 NORTE,Macrozona Centro / Casco Histórico,4,0,0,3
+370,22 NORTE & 5 1/2 ORIENTE C,Macrozona Norte / Acceso Lircay,4,0,0,3
+371,3 NORTE & 4 ORIENTE,Macrozona Centro / Casco Histórico,4,0,0,3
+372,30 ORIENTE & 9 1/2 SUR,Macrozona Suroriente / Las Rastras,4,0,0,3
+373,4 NORTE & 5 PONIENTE,Macrozona Centro / Casco Histórico,4,0,0,3
+374,4 ORIENTE & 8 NORTE,Macrozona Centro / Casco Histórico,4,0,0,3
+375,4 SUR & 5 ORIENTE,Macrozona Centro / Casco Histórico,4,0,0,3
+376,6 ORIENTE & 7 NORTE,Macrozona Centro / Casco Histórico,4,0,0,3
+377,7 ORIENTE & 8 NORTE,Macrozona Centro / Casco Histórico,4,0,0,3
+378,10 ORIENTE & CANCHA RAYADA,Macrozona Centro / Casco Histórico,3,0,0,3
+379,17 SUR & 9 ORIENTE,Macrozona Surponiente / Av. Colín,3,0,0,3
+380,18 1/2 ORIENTE & 8 SUR,Macrozona Suroriente / Las Rastras,3,0,0,3
+381,18 SUR & 8 PONIENTE,Macrozona Surponiente / Av. Colín,3,0,0,3
+382,2 NORTE & 31 ORIENTE,Macrozona Suroriente / Las Rastras,3,0,0,3
+383,2 ORIENTE & MONSENOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,3,0,0,3
+384,23 SUR & IGNACIO CARRERA PINTO,Macrozona Surponiente / Av. Colín,3,0,0,3
+385,25 SUR & 4 PONIENTE,Macrozona Surponiente / Av. Colín,3,0,0,3
+386,27 1/2 ORIENTE & 8 SUR,Macrozona Suroriente / Las Rastras,3,0,0,3
+387,3 NORTE & 5 ORIENTE,Macrozona Surponiente / Av. Colín,3,0,0,3
+388,3 NORTE & ISIDORO DEL SOLAR,Macrozona Centro / Casco Histórico,3,0,0,3
+389,3 NORTE & SALVADOR ALLENDE,Macrozona Centro / Casco Histórico,3,0,0,3
+390,3 ORIENTE & 8 NORTE,Macrozona Centro / Casco Histórico,3,0,0,3
+391,32 1/2 ORIENTE & 7 NORTE,Macrozona Suroriente / Las Rastras,3,0,0,3
+392,5 NORTE & 9 1/2 ORIENTE,Macrozona Centro / Casco Histórico,3,0,0,3
+393,1 SUR & 23 1/2 ORIENTE,Macrozona Suroriente / Las Rastras,2,0,0,3
+394,1 SUR & 5 ORIENTE,Macrozona Centro / Casco Histórico,2,0,0,3
+395,10 ORIENTE & 12 SUR,Macrozona Centro / Casco Histórico,2,0,0,3
+396,10 SUR & 32 ORIENTE,Macrozona Suroriente / Las Rastras,2,0,0,3
+397,13 ORIENTE,Macrozona Norte / Acceso Lircay,2,0,0,3
+398,14 SUR & 6 PONIENTE,Macrozona Surponiente / Av. Colín,2,0,0,3
+399,17 ORIENTE & 6 NORTE,Macrozona Centro / Casco Histórico,2,0,0,3
+400,18 NORTE & 3 ORIENTE,Macrozona Norte / Acceso Lircay,2,0,0,3
+401,18 ORIENTE & 4 SUR,Macrozona Suroriente / Las Rastras,2,0,0,3
+402,2 ORIENTE & 5 SUR,Macrozona Centro / Casco Histórico,2,0,0,3
+403,2 ORIENTE & ALAMEDA BERNARDO O'HIGGINS,Macrozona Centro / Casco Histórico,2,0,0,3
+404,2 ORIENTE & MONSEÑOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,2,0,0,3
+405,20 NORTE & 3 ORIENTE,Macrozona Norte / Acceso Lircay,2,0,0,3
+406,20 ORIENTE,Macrozona Suroriente / Las Rastras,2,0,0,3
+407,21 NORTE & CANAL DE LA LUZ,Macrozona Norte / Acceso Lircay,2,0,0,3
+408,22 NORTE & 22 ORIENTE,Macrozona Norte / Acceso Lircay,2,0,0,3
+409,24 NORTE & SAN VALENTIN,Macrozona Suroriente / Las Rastras,2,0,0,3
+410,3 NORTE & CIRCUNVALACION,Macrozona Suroriente / Las Rastras,2,0,0,3
+411,30 1/2 ORIENTE,Macrozona Surponiente / Av. Colín,2,0,0,3
+412,31 SUR & IGNACIO CARRERA PINTO,Macrozona Surponiente / Av. Colín,2,0,0,3
+413,39 ORIENTE & 6 1/2 SUR,Macrozona Suroriente / Las Rastras,2,0,0,3
+414,6 NORTE & 7 ORIENTE,Macrozona Centro / Casco Histórico,2,0,0,3
+415,7 NORTE & PRESIDENTE SALVADOR ALLENDE GOSSENS,Macrozona Centro / Casco Histórico,2,0,0,3
+416,1 PONIENTE,Macrozona Centro / Casco Histórico,1,0,0,3
+417,10 RIENTE & ALAMEDA BERNARDO O'HIGGINS,Macrozona Centro / Casco Histórico,1,0,0,3
+418,10 SUR & 14 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,3
+419,11 ORIENTE & 32 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,3
+420,11 ORIENTE & 6 NORTE,Macrozona Centro / Casco Histórico,1,0,0,3
+421,11 SUR,Macrozona Suroriente / Las Rastras,1,0,0,3
+422,12 1/2 SUR B & 14 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,3
+423,12 NORTE & CANCHA RAYADA,Macrozona Norte / Acceso Lircay,1,0,0,3
+424,14 NORTE & 4 1/2 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,3
+425,14 NORTE & CANAL DE LA LUZ,Macrozona Centro / Casco Histórico,1,0,0,3
+426,14 PONIENTE & 24 SUR,Macrozona Surponiente / Av. Colín,1,0,0,3
+427,15 ORIENTE & MONSEÑOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,1,0,0,3
+428,15 SUR & RIO CALLE CALLE,Macrozona Surponiente / Av. Colín,1,0,0,3
+429,16 1/2 ORIENTE B,Macrozona Norte / Acceso Lircay,1,0,0,3
+430,16 PONIENTE & 20 SUR,Macrozona Surponiente / Av. Colín,1,0,0,3
+431,17 ORIENTE & 9 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,3
+432,18 NORTE A & 5 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,3
+433,19 NORTE & 7 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,3
+434,2 PONIENTE & 23 SUR,Macrozona Surponiente / Av. Colín,1,0,0,3
+435,21 SUR & 9 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,3
+436,22 NORTE & 25 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,3
+437,22 NORTE & 28 1/2 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,3
+438,22 NORTE & 35 1/2 ORIENTE B,Macrozona Suroriente / Las Rastras,1,0,0,3
+439,23 1/2 NORTE & 40 1/2 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,3
+440,23 1/2 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,3
+441,24 NORTE & 40 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,3
+442,26 SUR & 4 1/2 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,3
+443,30 1/2 ORIENTE & 5 1/2 SUR,Macrozona Centro / Casco Histórico,1,0,0,3
+444,32 1/2 ORIENTE & 5 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,3
+445,32 ORIENTE & 5 1/2 SUR,Macrozona Suroriente / Las Rastras,1,0,0,3
+446,43 1/2 ORIENTE & 9 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,3
+447,5 1/2  SUR & 5 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,3
+448,6 1/2 SUR & PUERTAS NEGRAS,Macrozona Centro / Casco Histórico,1,0,0,3
+449,8 NORTE & MONSEÑOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,1,0,0,3
+450,CAMINO PUBLICO PROVIDENCIA,Macrozona Norte / Acceso Lircay,1,0,0,3
+451,EL ARENAL & SAN SEBASTIAN,Macrozona Surponiente / Av. Colín,1,0,0,3
+452,1 SUR & 8 ORIENTE,Macrozona Centro / Casco Histórico,13,0,0,2
+453,2 NORTE & 8 ORIENTE,Macrozona Centro / Casco Histórico,11,0,0,2
+454,1 NORTE & 5 ORIENTE,Macrozona Centro / Casco Histórico,10,0,0,2
+455,1 SUR & 12 ORIENTE,Macrozona Centro / Casco Histórico,10,0,0,2
+456,ESTACIONAMIENTO MALL PLAZA MAULE,Macrozona Suroriente / Las Rastras,10,0,0,2
+457,2 NORTE & 34 ORIENTE,Macrozona Suroriente / Las Rastras,9,0,0,2
+458,11 ORIENTE & 3 NORTE,Macrozona Centro / Casco Histórico,8,0,0,2
+459,1 ORIENTE,Macrozona Centro / Casco Histórico,6,0,0,2
+460,1 PONIENTE & 2 SUR,Macrozona Centro / Casco Histórico,6,0,0,2
+461,21 NORTE & 25 ORIENTE,Macrozona Norte / Acceso Lircay,6,0,0,2
+462,4 NORTE & 7 ORIENTE,Macrozona Centro / Casco Histórico,6,0,0,2
+463,10 NORTE & 11 ORIENTE,Macrozona Norte / Acceso Lircay,5,0,0,2
+464,12 NORTE & 6 ORIENTE,Macrozona Norte / Acceso Lircay,5,0,0,2
+465,12 ORIENTE & 2 SUR,Macrozona Centro / Casco Histórico,5,0,0,2
+466,1 1/2 NORTE & 6 ORIENTE,Macrozona Centro / Casco Histórico,4,0,0,2
+467,1 ORIENTE & 25 SUR,Macrozona Surponiente / Av. Colín,4,0,0,2
+468,1 ORIENTE & 3 NORTE,Macrozona Centro / Casco Histórico,4,0,0,2
+469,10 ORIENTE & BERNARDO O'HIGGINS,Macrozona Centro / Casco Histórico,4,0,0,2
+470,12 SUR & 14 ORIENTE,Macrozona Suroriente / Las Rastras,4,0,0,2
+471,14 PONIENTE & 26 SUR,Macrozona Surponiente / Av. Colín,4,0,0,2
+472,2 NORTE & 25 ORIENTE,Macrozona Suroriente / Las Rastras,4,0,0,2
+473,20 NORTE & 5 ORIENTE,Macrozona Norte / Acceso Lircay,4,0,0,2
+474,26 SUR,Macrozona Surponiente / Av. Colín,4,0,0,2
+475,3 SUR & 9 ORIENTE,Macrozona Centro / Casco Histórico,4,0,0,2
+476,8 ORIENTE & MONSENOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,4,0,0,2
+477,1 NORTE & ISIDORO DEL SOLAR,Macrozona Centro / Casco Histórico,3,0,0,2
+478,1 ORIENTE & 13 SUR,Macrozona Surponiente / Av. Colín,3,0,0,2
+479,1 ORIENTE & 7 NORTE,Macrozona Centro / Casco Histórico,3,0,0,2
+480,10 ORIENTE & 16 SUR,Macrozona Surponiente / Av. Colín,3,0,0,2
+481,10 ORIENTE & ALAMEDA BERNARDO O'HIGGINS,Macrozona Centro / Casco Histórico,3,0,0,2
+482,11 ORIENTE & 4 SUR,Macrozona Centro / Casco Histórico,3,0,0,2
+483,13 SUR & COLIN,Macrozona Surponiente / Av. Colín,3,0,0,2
+484,14 ORIENTE & 6 SUR,Macrozona Suroriente / Las Rastras,3,0,0,2
+485,15 ORIENTE & 3 1/2 SUR,Macrozona Suroriente / Las Rastras,3,0,0,2
+486,17 NORTE & 5 ORIENTE,Macrozona Norte / Acceso Lircay,3,0,0,2
+487,19 ORIENTE & 2 NORTE,Macrozona Suroriente / Las Rastras,3,0,0,2
+488,2 ORIENTE & 4 SUR,Macrozona Centro / Casco Histórico,3,0,0,2
+489,2 SUR & 6 ORIENTE,Macrozona Centro / Casco Histórico,3,0,0,2
+490,20 ORIENTE & 21 NORTE,Macrozona Norte / Acceso Lircay,3,0,0,2
+491,3 ORIENTE & 5 NORTE,Macrozona Centro / Casco Histórico,3,0,0,2
+492,3 SUR & 4 ORIENTE,Macrozona Centro / Casco Histórico,3,0,0,2
+493,4 PONIENTE & ALAMEDA BERNARDO O'HIGGINS,Macrozona Surponiente / Av. Colín,3,0,0,2
+494,5 ORIENTE & FORTALEZA,Macrozona Norte / Acceso Lircay,3,0,0,2
+495,6 ORIENTE & MONSEÑOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,3,0,0,2
+496,7 ORIENTE & LIRCAY,Macrozona Norte / Acceso Lircay,3,0,0,2
+497,1 ORIENTE,Macrozona Surponiente / Av. Colín,2,0,0,2
+498,1 SUR & ANDRES VACCARO,Macrozona Suroriente / Las Rastras,2,0,0,2
+499,10 ORIENTE & 19 NORTE,Macrozona Norte / Acceso Lircay,2,0,0,2
+500,10 ORIENTE & 3 1/2 NORTE,Macrozona Centro / Casco Histórico,2,0,0,2
+501,10 ORIENTE & 3 SUR,Macrozona Centro / Casco Histórico,2,0,0,2
+502,11 ORIENTE & 12 NORTE,Macrozona Norte / Acceso Lircay,2,0,0,2
+503,13 ORIENTE & 8 SUR,Macrozona Centro / Casco Histórico,2,0,0,2
+504,18 NORTE & LIRCAY,Macrozona Norte / Acceso Lircay,2,0,0,2
+505,2 NORTE & PRESIDENTE SALVADOR ALLENDE GOSSENS,Macrozona Centro / Casco Histórico,2,0,0,2
+506,20 ORIENTE & ANDRES VACARO,Macrozona Suroriente / Las Rastras,2,0,0,2
+507,20 SUR & COLIN,Macrozona Surponiente / Av. Colín,2,0,0,2
+508,21 ORIENTE & 6 SUR,Macrozona Suroriente / Las Rastras,2,0,0,2
+509,24 1/2 NORTE & 25 ORIENTE,Macrozona Norte / Acceso Lircay,2,0,0,2
+510,24 ORIENTE & SAN MIGUEL,Macrozona Suroriente / Las Rastras,2,0,0,2
+511,29 SUR & COLIN,Macrozona Surponiente / Av. Colín,2,0,0,2
+512,36 ORIENTE & 5 NORTE,Macrozona Suroriente / Las Rastras,2,0,0,2
+513,4 1/2 ORIENTE B,Macrozona Surponiente / Av. Colín,2,0,0,2
+514,4 NORTE & 4 PONIENTE,Macrozona Centro / Casco Histórico,2,0,0,2
+515,5 ORIENTE & TEMPLANZA,Macrozona Norte / Acceso Lircay,2,0,0,2
+516,8 ORIENTE & BERNARDO O'HIGGINS,Macrozona Centro / Casco Histórico,2,0,0,2
+517,CARLOS SCHOR & EL ARENAL,Macrozona Centro / Casco Histórico,2,0,0,2
+518,CASERIO DE LIRCAY & LIRCAY,Macrozona Norte / Acceso Lircay,2,0,0,2
+519,1 NORTE & 3 PONIENTE,Macrozona Centro / Casco Histórico,1,0,0,2
+520,10 1/2 SUR & 31 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,2
+521,10 SUR,Macrozona Suroriente / Las Rastras,1,0,0,2
+522,10 SUR & 14 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,2
+523,11 SUR & 34 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,2
+524,12 1/2 SUR & 7 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,2
+525,12 ORIENTE & 14 SUR,Macrozona Surponiente / Av. Colín,1,0,0,2
+526,12 Y 13 SUR & 5 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,2
+527,13 1/2 NORTE B & 2 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,2
+528,13 ORIENTE & 6 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,2
+529,13 SUR & 14 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,2
+530,13 SUR & 2 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,2
+531,14 NORTE & 3 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,2
+532,14 ORIENTE & 2 1/2 NORTE,Macrozona Centro / Casco Histórico,1,0,0,2
+533,14 ORIENTE & 5 1/2 NORTE,Macrozona Centro / Casco Histórico,1,0,0,2
+534,14 SUR & 9 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,2
+535,16 SUR & 9 1/2 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,2
+536,18 NORTE & 4 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,2
+537,19 1/2 ORIENTE & 8 1/2 SUR,Macrozona Suroriente / Las Rastras,1,0,0,2
+538,19 1/2 ORIENTE & 9 SUR,Macrozona Suroriente / Las Rastras,1,0,0,2
+539,19 SUR & COLIN,Macrozona Surponiente / Av. Colín,1,0,0,2
+540,2 NORTE & CALETERA RUTA 5 SUR,Macrozona Centro / Casco Histórico,1,0,0,2
+541,20 NORTE & CANAL DE LA LUZ,Macrozona Norte / Acceso Lircay,1,0,0,2
+542,20 NORTE C & CIRCUNVALACION,Macrozona Norte / Acceso Lircay,1,0,0,2
+543,21 ORIENTE & 4 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,2
+544,21 SUR & 8 PONIENTE,Macrozona Suroriente / Las Rastras,1,0,0,2
+545,22 NORTE & 26 1/2 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,2
+546,22 NORTE & 35 1/2 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,2
+547,22 NORTE & 35 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,2
+548,23 1/2 ORIENTE & 24 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,2
+549,"23 NORTE """"A"""" & 25 ORIENTE",Macrozona Norte / Acceso Lircay,1,0,0,2
+550,23 PONIENTE & 26 1/2 SUR E,Macrozona Surponiente / Av. Colín,1,0,0,2
+551,24 1/2 NORTE & 32 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,2
+552,24 1/2 NORTE & 6 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,2
+553,25 ORIENTE & 8 1/2 SUR B,Macrozona Suroriente / Las Rastras,1,0,0,2
+554,3 ORIENTE & MONSENOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,1,0,0,2
+555,32 ORIENTE & 6 SUR B,Macrozona Suroriente / Las Rastras,1,0,0,2
+556,32 ORIENTE & 7 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,2
+557,33 1/2 ORIENTE A & 9 1/2 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,2
+558,33 ORIENTE & 8 1/2 SUR,Macrozona Centro / Casco Histórico,1,0,0,2
+559,5 1/2 ORIENTE & CIRCUNVALACION,Macrozona Centro / Casco Histórico,1,0,0,2
+560,5 NORTE & ALAMEDA BERNARDO O'HIGGINS,Macrozona Centro / Casco Histórico,1,0,0,2
+561,5 ORIENTE & CANAL DE LA LUZ,Macrozona Norte / Acceso Lircay,1,0,0,2
+562,5 ORIENTE G,Macrozona Norte / Acceso Lircay,1,0,0,2
+563,6 1/2 PONIENTE & CARLOS SCHOR,Macrozona Centro / Casco Histórico,1,0,0,2
+564,6 ORIENTE & CIRCUNVALACION NORTE,Macrozona Norte / Acceso Lircay,1,0,0,2
+565,6 PONIENTE & 8 SUR,Macrozona Surponiente / Av. Colín,1,0,0,2
+566,7 PONIENTE & ARTURO PRAT,Macrozona Surponiente / Av. Colín,1,0,0,2
+567,9 1/2 NORTE C & LAS RASTRAS,Macrozona Norte / Acceso Lircay,1,0,0,2
+568,9 NORTE & 9 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,2
+569,CALLE 5 1/2 & CIRCUNVALACION,Macrozona Centro / Casco Histórico,1,0,0,2
+570,CAMINO EL ORIENTE & VILLA ESTACION,Macrozona Suroriente / Las Rastras,1,0,0,2
+571,CAMINO PUERTAS NEGRAS & SAN MIGUEL,Macrozona Suroriente / Las Rastras,1,0,0,2
+572,CIRCUNVALACION & HUILLIGORBOA,Macrozona Suroriente / Las Rastras,1,0,0,2
+573,GUIDO LIBRET & MONSEÑOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,1,0,0,2
+574,LIRCAY & RETORNO,Macrozona Suroriente / Las Rastras,1,0,0,2
+575,21 ORIENTE,Macrozona Suroriente / Las Rastras,13,0,0,1
+576,1 SUR & 6 ORIENTE,Macrozona Centro / Casco Histórico,11,0,0,1
+577,1 NORTE & 9 ORIENTE,Macrozona Centro / Casco Histórico,10,0,0,1
+578,2 NORTE & LAS RASTRAS,Macrozona Suroriente / Las Rastras,10,0,0,1
+579,1 NORTE & 1 PONIENTE,Macrozona Centro / Casco Histórico,7,0,0,1
+580,8 ORIENTE & MONSEÑOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,7,0,0,1
+581,1 ORIENTE & BERNARDO O'HIGGINS,Macrozona Centro / Casco Histórico,6,0,0,1
+582,2 NORTE & 7 ORIENTE,Macrozona Centro / Casco Histórico,6,0,0,1
+583,20 ORIENTE & SAN MIGUEL,Macrozona Suroriente / Las Rastras,6,0,0,1
+584,6 ORIENTE,Macrozona Centro / Casco Histórico,6,0,0,1
+585,1 SUR,Macrozona Centro / Casco Histórico,5,0,0,1
+586,1 SUR & 10 ORIENTE,Macrozona Centro / Casco Histórico,5,0,0,1
+587,1 Y 2 NORTE & 6 ORIENTE,Macrozona Centro / Casco Histórico,5,0,0,1
+588,18 SUR & 6 ORIENTE,Macrozona Surponiente / Av. Colín,5,0,0,1
+589,2 NORTE & ISIDORO DEL SOLAR,Macrozona Centro / Casco Histórico,5,0,0,1
+590,2 PONIENTE & MONSENOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,5,0,0,1
+591,2 SUR & 5 ORIENTE,Macrozona Centro / Casco Histórico,5,0,0,1
+592,5 PONIENTE & BERNARDO O'HIGGINS,Macrozona Surponiente / Av. Colín,5,0,0,1
+593,6 ORIENTE & ALAMEDA BERNARDO O'HIGGINS,Macrozona Centro / Casco Histórico,5,0,0,1
+594,MONSENOR MANUEL LARRAIN & PRESIDENTE SALVADOR ALLENDE GOSSENS,Macrozona Centro / Casco Histórico,5,0,0,1
+595,10 NORTE & LAS RASTRAS,Macrozona Suroriente / Las Rastras,4,0,0,1
+596,11 ORIENTE & 3 SUR,Macrozona Centro / Casco Histórico,4,0,0,1
+597,12 ORIENTE & MONSENOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,4,0,0,1
+598,12 SUR,Macrozona Suroriente / Las Rastras,4,0,0,1
+599,13 ORIENTE & 6 SUR,Macrozona Centro / Casco Histórico,4,0,0,1
+600,18 NORTE,Macrozona Norte / Acceso Lircay,4,0,0,1
+601,18 SUR & 5 PONIENTE,Macrozona Surponiente / Av. Colín,4,0,0,1
+602,2 NORTE & 9 ORIENTE,Macrozona Centro / Casco Histórico,4,0,0,1
+603,3 NORTE & 9 ORIENTE,Macrozona Centro / Casco Histórico,4,0,0,1
+604,34 ORIENTE,Macrozona Suroriente / Las Rastras,4,0,0,1
+605,5 ORIENTE & MONSENOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,4,0,0,1
+606,9 NORTE & LIRCAY,Macrozona Centro / Casco Histórico,4,0,0,1
+607,1 NORTE & 16 ORIENTE,Macrozona Suroriente / Las Rastras,3,0,0,1
+608,1 ORIENTE & 1 SUR,Macrozona Centro / Casco Histórico,3,0,0,1
+609,1 ORIENTE & 12 NORTE,Macrozona Norte / Acceso Lircay,3,0,0,1
+610,1 SUR & 17 ORIENTE,Macrozona Suroriente / Las Rastras,3,0,0,1
+611,10 ORIENTE & MONSEÑOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,3,0,0,1
+612,10 SUR A & 34 ORIENTE,Macrozona Suroriente / Las Rastras,3,0,0,1
+613,14 ORIENTE & 14 SUR,Macrozona Suroriente / Las Rastras,3,0,0,1
+614,14 ORIENTE & 5 NORTE,Macrozona Centro / Casco Histórico,3,0,0,1
+615,17 NORTE & 18 ORIENTE,Macrozona Norte / Acceso Lircay,3,0,0,1
+616,19 ORIENTE & 8 SUR,Macrozona Suroriente / Las Rastras,3,0,0,1
+617,2 ORIENTE & 2 SUR,Macrozona Centro / Casco Histórico,3,0,0,1
+618,25 SUR & IGNACIO CARRERA PINTO,Macrozona Surponiente / Av. Colín,3,0,0,1
+619,26 SUR & COLIN,Macrozona Surponiente / Av. Colín,3,0,0,1
+620,3 1/2 NORTE & PRESIDENTE SALVADOR ALLENDE GOSSENS,Macrozona Suroriente / Las Rastras,3,0,0,1
+621,30 ORIENTE & 4 NORTE,Macrozona Suroriente / Las Rastras,3,0,0,1
+622,4 ORIENTE & ALAMEDA BERNARDO O'HIGGINS,Macrozona Centro / Casco Histórico,3,0,0,1
+623,5 PONIENTE & 6 NORTE,Macrozona Centro / Casco Histórico,3,0,0,1
+624,6 PONIENTE & ALAMEDA BERNARDO O'HIGGINS,Macrozona Centro / Casco Histórico,3,0,0,1
+625,7 SUR & SALVADOR ALLENDE,Macrozona Centro / Casco Histórico,3,0,0,1
+626,1 1/2 PONIENTE & 20 SUR,Macrozona Surponiente / Av. Colín,2,0,0,1
+627,1 ORIENTE & 6 SUR,Macrozona Centro / Casco Histórico,2,0,0,1
+628,1 PONIENTE & MONSEÑOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,2,0,0,1
+629,1 SUR & 11 ORIENTE,Macrozona Centro / Casco Histórico,2,0,0,1
+630,10 ORIENTE & 7 SUR,Macrozona Centro / Casco Histórico,2,0,0,1
+631,10 SUR & 11 ORIENTE,Macrozona Centro / Casco Histórico,2,0,0,1
+632,10 SUR & 9 ORIENTE,Macrozona Centro / Casco Histórico,2,0,0,1
+633,11 ORIENTE,Macrozona Surponiente / Av. Colín,2,0,0,1
+634,12 NORTE & 7 ORIENTE,Macrozona Norte / Acceso Lircay,2,0,0,1
+635,14 PONIENTE & 20 ORIENTE,Macrozona Surponiente / Av. Colín,2,0,0,1
+636,14 SUR & 5 ORIENTE,Macrozona Surponiente / Av. Colín,2,0,0,1
+637,17 NORTE & 5 1/2 ORIENTE,Macrozona Norte / Acceso Lircay,2,0,0,1
+638,17 NORTE & 5 SUR,Macrozona Suroriente / Las Rastras,2,0,0,1
+639,17 NORTE & LIRCAY,Macrozona Norte / Acceso Lircay,2,0,0,1
+640,17 Y 18 ORIENTE & 7 NORTE,Macrozona Centro / Casco Histórico,2,0,0,1
+641,18 ORIENTE & CIRCUNVALACION NORTE,Macrozona Suroriente / Las Rastras,2,0,0,1
+642,18 SUR & COLIN,Macrozona Surponiente / Av. Colín,2,0,0,1
+643,19 NORTE & CANAL DE LA LUZ,Macrozona Norte / Acceso Lircay,2,0,0,1
+644,2 ORIENTE & 3 SUR,Macrozona Centro / Casco Histórico,2,0,0,1
+645,2 PONIENTE & 4 NORTE,Macrozona Centro / Casco Histórico,2,0,0,1
+646,2 PONIENTE & EL ARENAL,Macrozona Surponiente / Av. Colín,2,0,0,1
+647,2 Y 3 ORIENTE & 4 NORTE,Macrozona Surponiente / Av. Colín,2,0,0,1
+648,20 ORIENTE & 5 SUR,Macrozona Suroriente / Las Rastras,2,0,0,1
+649,21 NORTE & EL AGUA,Macrozona Norte / Acceso Lircay,2,0,0,1
+650,21 SUR & IGNACIO CARRERA PINTO,Macrozona Surponiente / Av. Colín,2,0,0,1
+651,22 1/2 NORTE,Macrozona Norte / Acceso Lircay,2,0,0,1
+652,23 NORTE & 5 1/2 ORIENTE G,Macrozona Norte / Acceso Lircay,2,0,0,1
+653,23 ORIENTE & 5 NORTE,Macrozona Suroriente / Las Rastras,2,0,0,1
+654,25 ORIENTE & 8 SUR,Macrozona Suroriente / Las Rastras,2,0,0,1
+655,26 1/2 ORIENTE & 8 SUR,Macrozona Surponiente / Av. Colín,2,0,0,1
+656,26 SUR & 6 PONIENTE,Macrozona Surponiente / Av. Colín,2,0,0,1
+657,27 ORIENTE & 9 SUR,Macrozona Suroriente / Las Rastras,2,0,0,1
+658,27 SUR & CARRERA PINTO,Macrozona Surponiente / Av. Colín,2,0,0,1
+659,3 1/2 NORTE & 8 ORIENTE,Macrozona Centro / Casco Histórico,2,0,0,1
+660,3 NORTE & PRESIDENTE SALVADOR ALLENDE GOSSENS,Macrozona Centro / Casco Histórico,2,0,0,1
+661,3 ORIENTE & 4 SUR,Macrozona Centro / Casco Histórico,2,0,0,1
+662,3 ORIENTE & ALAMEDA BERNARDO O'HIGGINS,Macrozona Centro / Casco Histórico,2,0,0,1
+663,3 PONIENTE & BERNARDO O'HIGGINS,Macrozona Centro / Casco Histórico,2,0,0,1
+664,30 ORIENTE & 4 1/2 NORTE A,Macrozona Suroriente / Las Rastras,2,0,0,1
+665,30 ORIENTE & 6 SUR,Macrozona Suroriente / Las Rastras,2,0,0,1
+666,31 1/2 ORIENTE & 8 SUR,Macrozona Suroriente / Las Rastras,2,0,0,1
+667,32 ORIENTE & 4 NORTE,Macrozona Suroriente / Las Rastras,2,0,0,1
+668,39 ORIENTE,Macrozona Suroriente / Las Rastras,2,0,0,1
+669,4 ORIENTE & 7 NORTE,Macrozona Centro / Casco Histórico,2,0,0,1
+670,4 ORIENTE & MONSEÑOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,2,0,0,1
+671,45 ORIENTE & SAN MIGUEL,Macrozona Suroriente / Las Rastras,2,0,0,1
+672,5 ORIENTE & COSTANERA,Macrozona Centro / Casco Histórico,2,0,0,1
+673,5 PONIENTE,Macrozona Surponiente / Av. Colín,2,0,0,1
+674,6 NORTE & 8 ORIENTE,Macrozona Centro / Casco Histórico,2,0,0,1
+675,6 ORIENTE & MONSENOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,2,0,0,1
+676,8 PONIENTE,Macrozona Surponiente / Av. Colín,2,0,0,1
+677,BERNARDO O'HIGGINS & CARDENAL RAUL SILVA HENRIQUEZ,Macrozona Centro / Casco Histórico,2,0,0,1
+678,CALLE DE SERVICIO,Macrozona Centro / Casco Histórico,2,0,0,1
+679,CANCHA RAYADA & PRESIDENTE SALVADOR ALLENDE GOSSENS,Macrozona Centro / Casco Histórico,2,0,0,1
+680,CARLOS SCHORR,Macrozona Centro / Casco Histórico,2,0,0,1
+681,CASERIO LIRCAY & LIRCAY,Macrozona Norte / Acceso Lircay,2,0,0,1
+682,ISIDORO DEL SOLAR,Macrozona Centro / Casco Histórico,2,0,0,1
+683,MONSEÑOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,2,0,0,1
+684,1 1/2 NORTE & PADRE GUIDO LEBRET,Macrozona Centro / Casco Histórico,1,0,0,1
+685,1 1/2 PONIENTE & 14 SUR,Macrozona Surponiente / Av. Colín,1,0,0,1
+686,1 1/2 SUR & 23 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,1
+687,1 NORTE & 11 Y 12 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,1
+688,1 ORIENTE & 12 1/2 SUR A,Macrozona Suroriente / Las Rastras,1,0,0,1
+689,1 ORIENTE & 13 1/2 SUR B,Macrozona Surponiente / Av. Colín,1,0,0,1
+690,1 ORIENTE & EL ARENAL,Macrozona Surponiente / Av. Colín,1,0,0,1
+691,1 ORIENTE A & 16 SUR,Macrozona Surponiente / Av. Colín,1,0,0,1
+692,1 PONIENTE & 12 SUR,Macrozona Surponiente / Av. Colín,1,0,0,1
+693,1 PONIENTE & MONSENOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,1,0,0,1
+694,1 SUR & 2 PONIENTE,Macrozona Centro / Casco Histórico,1,0,0,1
+695,1 SUR 1 NORTE & 7 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,1
+696,1 Y 2 SUR & 6 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,1
+697,10 1/2 ORIENTE & 14 SUR,Macrozona Surponiente / Av. Colín,1,0,0,1
+698,10 1/2 ORIENTE & 19 NORTE,Macrozona Surponiente / Av. Colín,1,0,0,1
+699,10 1/2 SUR & 33 ORIENTE B,Macrozona Suroriente / Las Rastras,1,0,0,1
+700,10 NORTE & 4 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,1
+701,10 NORTE & PRESIDENTE SALVADOR ALLENDE GOSSENS,Macrozona Norte / Acceso Lircay,1,0,0,1
+702,10 ORIENTE & 22 SUR,Macrozona Surponiente / Av. Colín,1,0,0,1
+703,10 ORIENTE & 6 NORTE,Macrozona Centro / Casco Histórico,1,0,0,1
+704,10 ORIENTE & 8 NORTE,Macrozona Centro / Casco Histórico,1,0,0,1
+705,10 SUR & 2 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,1
+706,10 SUR & 31 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,1
+707,10 SUR & 34 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,1
+708,10 SUR & 36 ORIENTE B,Macrozona Surponiente / Av. Colín,1,0,0,1
+709,10 SUR & IGNACIO CARRERA PINTO,Macrozona Surponiente / Av. Colín,1,0,0,1
+710,10 Y 11 ORIENTE & 4 NORTE,Macrozona Centro / Casco Histórico,1,0,0,1
+711,11 1/2 SUR & 14 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,1
+712,11 1/2 SUR & 9 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,1
+713,11 ORIENTE & 14 SUR,Macrozona Surponiente / Av. Colín,1,0,0,1
+714,11 ORIENTE & 16 1/2 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,1
+715,11 ORIENTE & 16 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,1
+716,11 ORIENTE & 8 1/2 SUR,Macrozona Centro / Casco Histórico,1,0,0,1
+717,11 ORIENTE & 9 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,1
+718,11 ORIENTE & COSTANERA,Macrozona Centro / Casco Histórico,1,0,0,1
+719,11 PONIENTE & 20 SUR,Macrozona Surponiente / Av. Colín,1,0,0,1
+720,11 PONIENTE & 29 SUR,Macrozona Surponiente / Av. Colín,1,0,0,1
+721,11 SUR & 23 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,1
+722,11 Y 12 NORTE & 5 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,1
+723,12 1/2 SUR & 5 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,1
+724,12 1/2 SUR & 5 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,1
+725,12 1/2 SUR & 8 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,1
+726,12 NORTE & 2 1/2 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,1
+727,12 ORIENTE & 4 NORTE,Macrozona Centro / Casco Histórico,1,0,0,1
+728,12 PONIENTE & 19 SUR,Macrozona Surponiente / Av. Colín,1,0,0,1
+729,12 SUR & 6 1/2 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,1
+730,12 Y 13 ORIENTE & 2 NORTE,Macrozona Centro / Casco Histórico,1,0,0,1
+731,13 NORTE & 14 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,1
+732,13 NORTE & 23 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,1
+733,13 NORTE & 6 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,1
+734,13 NORTE & 8 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,1
+735,13 ORIENTE & 13 SUR,Macrozona Suroriente / Las Rastras,1,0,0,1
+736,13 ORIENTE & 21 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,1
+737,13 ORIENTE & 4 SUR,Macrozona Centro / Casco Histórico,1,0,0,1
+738,13 SUR,Macrozona Surponiente / Av. Colín,1,0,0,1
+739,13 SUR & 3 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,1
+740,13 SUR & SALVADOR ALLENDE,Macrozona Surponiente / Av. Colín,1,0,0,1
+741,14 NORTE & 2 PONIENTE,Macrozona Norte / Acceso Lircay,1,0,0,1
+742,14 ORIENTE & 15 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,1
+743,14 ORIENTE & CALETERA RUTA 5 SUR,Macrozona Centro / Casco Histórico,1,0,0,1
+744,14 SUR & 5 1/2 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,1
+745,15 1/2 ORIENTE & 7 NORTE,Macrozona Centro / Casco Histórico,1,0,0,1
+746,15 1/2 SUR & 18 1/2 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,1
+747,"15 1/2 SUR A & 30 1/2 ORIENTE """"A""""",Macrozona Suroriente / Las Rastras,1,0,0,1
+748,15 ORIENTE & 2 SUR,Macrozona Centro / Casco Histórico,1,0,0,1
+749,15 ORIENTE & 9 SUR,Macrozona Suroriente / Las Rastras,1,0,0,1
+750,15 ORIENTE & CIRCUNVALACION DIECISIETE NORTE,Macrozona Norte / Acceso Lircay,1,0,0,1
+751,15 ORIENTE & MONSENOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,1,0,0,1
+752,15 SUR & 8 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,1
+753,16 NORTE & 5 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,1
+754,16 ORIENTE & 2 SUR,Macrozona Suroriente / Las Rastras,1,0,0,1
+755,16 SUR & 3 SUR,Macrozona Surponiente / Av. Colín,1,0,0,1
+756,16 SUR & 5 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,1
+757,17 NORTE & 9 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,1
+758,17 PONIENTE & 22 SUR,Macrozona Surponiente / Av. Colín,1,0,0,1
+759,17 SUR & 3 1/2 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,1
+760,17 SUR & 6 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,1
+761,18 ORIENTE & 3 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,1
+762,18 SUR & 5 PONIENTE A,Macrozona Surponiente / Av. Colín,1,0,0,1
+763,18 SUR & 9 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,1
+764,19 NORTE & 3 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,1
+765,19 NORTE & 5 1/2 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,1
+766,19 NORTE B & 5 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,1
+767,19 PONIENTE & 26 SUR,Macrozona Surponiente / Av. Colín,1,0,0,1
+768,19 SUR & 8 SUR,Macrozona Surponiente / Av. Colín,1,0,0,1
+769,19 SUR & IGNACIO CARRERA PINTO,Macrozona Surponiente / Av. Colín,1,0,0,1
+770,2 1/2 NORTE & 23 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,1
+771,2 NORTE & 4 NORTE,Macrozona Centro / Casco Histórico,1,0,0,1
+772,2 NORTE & 8 PONIENTE,Macrozona Centro / Casco Histórico,1,0,0,1
+773,2 ORIENTE & 8 NORTE,Macrozona Centro / Casco Histórico,1,0,0,1
+774,2 PONIENTE & ISIDORO DEL SOLAR,Macrozona Centro / Casco Histórico,1,0,0,1
+775,2 Y 3 SUR & 7 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,1
+776,20 1/2 NORTE & 22 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,1
+777,20 1/2 NORTE A & 5 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,1
+778,21 NORTE A & 8 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,1
+779,21 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,1
+780,21 PONIENTE & 26 SUR,Macrozona Surponiente / Av. Colín,1,0,0,1
+781,21 PONIENTE & 27 SUR,Macrozona Surponiente / Av. Colín,1,0,0,1
+782,21 SUR & 3 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,1
+783,22 1/2 NORTE & 5 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,1
+784,22 1/2 NORTE A & 36 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,1
+785,22 1/2 NORTE B & RAMADILLAS DE LIRCAY,Macrozona Suroriente / Las Rastras,1,0,0,1
+786,22 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,1
+787,22 NORTE & 35 1/2 ORIENTE A,Macrozona Suroriente / Las Rastras,1,0,0,1
+788,22 NORTE & 5 1/2 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,1
+789,22 NORTE & 5 ORIENTE G,Macrozona Norte / Acceso Lircay,1,0,0,1
+790,22 ORIENTE & 8 1/2 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,1
+791,22 PONIENTE & 26 1/2 SUR F,Macrozona Surponiente / Av. Colín,1,0,0,1
+792,22 SUR & 9 1/2 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,1
+793,23 NORTE & 3 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,1
+794,23 ORIENTE & 3 1/2 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,1
+795,23 ORIENTE & PASAJE UNO SUR,Macrozona Suroriente / Las Rastras,1,0,0,1
+796,24 NORTE & 5 1/2 ORIENTE G,Macrozona Norte / Acceso Lircay,1,0,0,1
+797,24 NORTE & 5 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,1
+798,24 ORIENTE & 3 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,1
+799,25 NORTE & 5 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,1
+800,25 NORTE A & 5 ORIENTE G,Macrozona Suroriente / Las Rastras,1,0,0,1
+801,25 ORIENTE & 4 NORTE A,Macrozona Suroriente / Las Rastras,1,0,0,1
+802,25 PONIENTE & 6 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,1
+803,25 SUR & 5 PONIENTE B,Macrozona Surponiente / Av. Colín,1,0,0,1
+804,26 SUR & 4 1/2 PONIENTE B,Macrozona Surponiente / Av. Colín,1,0,0,1
+805,26 SUR & 5 1/2 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,1
+806,26 SUR & 6 1/2 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,1
+807,27 NORTE & 5 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,1
+808,27 ORIENTE & 7 SUR,Macrozona Suroriente / Las Rastras,1,0,0,1
+809,28 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,1
+810,28 ORIENTE & 8 SUR,Macrozona Suroriente / Las Rastras,1,0,0,1
+811,3 1/2 NORTE & 9 1/2 ORIENTE A,Macrozona Centro / Casco Histórico,1,0,0,1
+812,3 NORTE,Macrozona Centro / Casco Histórico,1,0,0,1
+813,3 NORTE & 30 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,1
+814,3 NORTE & 7 NORTE,Macrozona Centro / Casco Histórico,1,0,0,1
+815,3 ORIENTE & 6 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,1
+816,3 ORIENTE & COSTANERA,Macrozona Centro / Casco Histórico,1,0,0,1
+817,3 PONIENTE & DIAG,Macrozona Suroriente / Las Rastras,1,0,0,1
+818,3 SUR & CARLOS SCHORR,Macrozona Centro / Casco Histórico,1,0,0,1
+819,30 1/2 ORIENTE & 6 1/2 SUR B,Macrozona Centro / Casco Histórico,1,0,0,1
+820,30 1/2 ORIENTE A & 8 SUR,Macrozona Suroriente / Las Rastras,1,0,0,1
+821,30 ORIENTE & 4 NORTE A,Macrozona Suroriente / Las Rastras,1,0,0,1
+822,30 ORIENTE & 8 1/2 SUR,Macrozona Suroriente / Las Rastras,1,0,0,1
+823,31 1/2 ORIENTE & 5 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,1
+824,31 1/2 ORIENTE B & 8 SUR,Macrozona Suroriente / Las Rastras,1,0,0,1
+825,31 ORIENTE & SAN MIGUEL,Macrozona Suroriente / Las Rastras,1,0,0,1
+826,32 ORIENTE & 4 1/2 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,1
+827,33 1/2 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,1
+828,33 ORIENTE & 6 SUR,Macrozona Suroriente / Las Rastras,1,0,0,1
+829,33 ORIENTE C & 8 SUR,Macrozona Suroriente / Las Rastras,1,0,0,1
+830,34 1/2 ORIENTE & 7 1/2 SUR B,Macrozona Suroriente / Las Rastras,1,0,0,1
+831,4 1/2 NORTE & 40 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,1
+832,4 1/2 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,1
+833,4 1/2 ORIENTE C & CIRCUNVALACION,Macrozona Norte / Acceso Lircay,1,0,0,1
+834,4 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,1
+835,4 ORIENTE & 5 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,1
+836,4 ORIENTE & 9 NORTE,Macrozona Centro / Casco Histórico,1,0,0,1
+837,4 Y 5 NORTE & CIRCUNVALACION,Macrozona Centro / Casco Histórico,1,0,0,1
+838,40 ORIENTE & 5 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,1
+839,5 1/2 NORTE & 5 PONIENTE,Macrozona Centro / Casco Histórico,1,0,0,1
+840,5 1/2 ORIENTE B,Macrozona Norte / Acceso Lircay,1,0,0,1
+841,5 NORTE & 6 NORTE,Macrozona Centro / Casco Histórico,1,0,0,1
+842,5 Y 6 ORIENTE & COSTANERA,Macrozona Centro / Casco Histórico,1,0,0,1
+843,5 Y MEDIO PONIENTE & CARLOS SCHORR,Macrozona Surponiente / Av. Colín,1,0,0,1
+844,6 1/2 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,1
+845,6 1/2 PONIENTE & CARLOS SCHORR,Macrozona Centro / Casco Histórico,1,0,0,1
+846,6 1/2 SUR & 6 PONIENTE,Macrozona Centro / Casco Histórico,1,0,0,1
+847,6 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,1
+848,6 NORTE & CIRCUNVALACION,Macrozona Centro / Casco Histórico,1,0,0,1
+849,6 NORTE & PRESIDENTE SALVADOR ALLENDE GOSSENS,Macrozona Centro / Casco Histórico,1,0,0,1
+850,6 PONIENTE & LAS CAMELIAS,Macrozona Surponiente / Av. Colín,1,0,0,1
+851,6 SUR & 8 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,1
+852,6 SUR & 9 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,1
+853,6 SUR & BERNARDO O'HIGGINS,Macrozona Surponiente / Av. Colín,1,0,0,1
+854,6 SUR & PUERTAS NEGRAS,Macrozona Centro / Casco Histórico,1,0,0,1
+855,7 SUR,Macrozona Surponiente / Av. Colín,1,0,0,1
+856,8 1/2 SUR & JERUSALEN,Macrozona Suroriente / Las Rastras,1,0,0,1
+857,8 1/2 SUR & SALVADOR ALLENDE,Macrozona Centro / Casco Histórico,1,0,0,1
+858,8 PONIENTE & 8 SUR,Macrozona Surponiente / Av. Colín,1,0,0,1
+859,8 SUR & 9 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,1
+860,8 SUR & CIRCUNVALACION TREINTA ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,1
+861,8 SUR & PRESIDENTE SALVADOR ALLENDE GOSSENS,Macrozona Centro / Casco Histórico,1,0,0,1
+862,9 1/2 ORIENTE & 9 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,1
+863,9 1/2 ORIENTE & BERNARDO O'HIGGINS,Macrozona Surponiente / Av. Colín,1,0,0,1
+864,ALAMEDA BERNARDO O'HIGGINS & CANCHA RAYADA,Macrozona Norte / Acceso Lircay,1,0,0,1
+865,ARTURO PRAT & IGNACIO CARRERA PINTO,Macrozona Surponiente / Av. Colín,1,0,0,1
+866,BERNARDO O'HIGGINS & CANCHA RAYADA,Macrozona Norte / Acceso Lircay,1,0,0,1
+867,CALLE 2 & PASAJE E,Macrozona Centro / Casco Histórico,1,0,0,1
+868,CAMINO LAS OBRAS,Macrozona Suroriente / Las Rastras,1,0,0,1
+869,CANAL DE LA LUZ,Macrozona Centro / Casco Histórico,1,0,0,1
+870,CANCHA RAYADA & SALVADOR ALLENDE,Macrozona Centro / Casco Histórico,1,0,0,1
+871,CARDENAL RAUL SILVA HENRIQUEZ & MONSENOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,1,0,0,1
+872,COLIN,Macrozona Surponiente / Av. Colín,1,0,0,1
+873,COLIN & TREINTA Y UNO SUR,Macrozona Surponiente / Av. Colín,1,0,0,1
+874,HUILLIBORGOA & LIRCAY,Macrozona Norte / Acceso Lircay,1,0,0,1
+875,IGNACIO CARRERA PINTO & TRECE SUR,Macrozona Surponiente / Av. Colín,1,0,0,1
+876,INTERIOR SERVICENTRO PETROBRAS,Macrozona Centro / Casco Histórico,1,0,0,1
+877,LA VIÑA & LAS RASTRAS,Macrozona Suroriente / Las Rastras,1,0,0,1
+878,LIRCAY & OBISPO CARLOS GONZALEZ CRUCHAGA,Macrozona Suroriente / Las Rastras,1,0,0,1
+879,LIRCAY & QUINTA LOS ANGELES,Macrozona Norte / Acceso Lircay,1,0,0,1
+880,LIRCAY & SANTA RITA,Macrozona Norte / Acceso Lircay,1,0,0,1
+881,PUERTAS NEGRAS & SAN MIGUEL,Macrozona Suroriente / Las Rastras,1,0,0,1
+882,VILLA LOS CONDORES,Macrozona Centro / Casco Histórico,1,0,0,1
+883,ESTACIONAMIENTOS MALL PLAZA MAULE,Macrozona Suroriente / Las Rastras,15,0,0,0
+884,11 ORIENTE & 2 NORTE,Macrozona Centro / Casco Histórico,9,0,0,0
+885,17 ORIENTE & 2 NORTE,Macrozona Suroriente / Las Rastras,9,0,0,0
+886,1 ORIENTE & 2 NORTE,Macrozona Centro / Casco Histórico,8,0,0,0
+887,1 SUR & 13 ORIENTE,Macrozona Centro / Casco Histórico,8,0,0,0
+888,1 SUR & 2 ORIENTE,Macrozona Centro / Casco Histórico,7,0,0,0
+889,12 ORIENTE & 3 SUR,Macrozona Centro / Casco Histórico,7,0,0,0
+890,1 ORIENTE & MONSENOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,6,0,0,0
+891,21 NORTE,Macrozona Norte / Acceso Lircay,6,0,0,0
+892,1 1/2 NORTE & 14 ORIENTE,Macrozona Centro / Casco Histórico,5,0,0,0
+893,1 SUR & SALVADOR ALLENDE,Macrozona Centro / Casco Histórico,5,0,0,0
+894,14 ORIENTE & 4 SUR,Macrozona Centro / Casco Histórico,5,0,0,0
+895,18 ORIENTE,Macrozona Suroriente / Las Rastras,5,0,0,0
+896,IGNACIO CARRERA PINTO,Macrozona Surponiente / Av. Colín,5,0,0,0
+897,1 NORTE & 13 ORIENTE,Macrozona Centro / Casco Histórico,4,0,0,0
+898,1 ORIENTE & 5 SUR,Macrozona Centro / Casco Histórico,4,0,0,0
+899,1 PONIENTE & 4 NORTE,Macrozona Centro / Casco Histórico,4,0,0,0
+900,10 ORIENTE,Macrozona Centro / Casco Histórico,4,0,0,0
+901,13 1/2 ORIENTE,Macrozona Norte / Acceso Lircay,4,0,0,0
+902,13 ORIENTE & 2 Y 3 SUR,Macrozona Suroriente / Las Rastras,4,0,0,0
+903,14 ORIENTE & 3 1/2 SUR,Macrozona Centro / Casco Histórico,4,0,0,0
+904,14 ORIENTE & 3 SUR,Macrozona Centro / Casco Histórico,4,0,0,0
+905,2 SUR,Macrozona Centro / Casco Histórico,4,0,0,0
+906,2 SUR & 8 ORIENTE,Macrozona Centro / Casco Histórico,4,0,0,0
+907,5 ORIENTE,Macrozona Surponiente / Av. Colín,4,0,0,0
+908,8 ORIENTE,Macrozona Centro / Casco Histórico,4,0,0,0
+909,9 ORIENTE & ALAMEDA BERNARDO O'HIGGINS,Macrozona Centro / Casco Histórico,4,0,0,0
+910,CIRCUNVALACION TREINTA ORIENTE,Macrozona Suroriente / Las Rastras,4,0,0,0
+911,LAS RASTRAS & SAN VALENTIN,Macrozona Suroriente / Las Rastras,4,0,0,0
+912,1 1/2 NORTE & 5 ORIENTE,Macrozona Centro / Casco Histórico,3,0,0,0
+913,1 NORTE & 18 ORIENTE,Macrozona Suroriente / Las Rastras,3,0,0,0
+914,1 NORTE & 2 PONIENTE,Macrozona Centro / Casco Histórico,3,0,0,0
+915,1 NORTE & 3 ORIENTE,Macrozona Centro / Casco Histórico,3,0,0,0
+916,1 ORIENTE & 4 NORTE,Macrozona Centro / Casco Histórico,3,0,0,0
+917,1 PONIENTE & BERNARDO O'HIGGINS,Macrozona Centro / Casco Histórico,3,0,0,0
+918,1 SUR & 7 ORIENTE,Macrozona Centro / Casco Histórico,3,0,0,0
+919,11 Y 12 ORIENTE & 2 NORTE,Macrozona Centro / Casco Histórico,3,0,0,0
+920,12 ORIENTE & 3 1/2 SUR,Macrozona Centro / Casco Histórico,3,0,0,0
+921,13 ORIENTE & 19 NORTE,Macrozona Norte / Acceso Lircay,3,0,0,0
+922,13 ORIENTE & 2 SUR,Macrozona Centro / Casco Histórico,3,0,0,0
+923,14 ORIENTE & 7 NORTE,Macrozona Norte / Acceso Lircay,3,0,0,0
+924,14 ORIENTE & 7 SUR,Macrozona Suroriente / Las Rastras,3,0,0,0
+925,14 PONIENTE,Macrozona Surponiente / Av. Colín,3,0,0,0
+926,15 SUR & IGNACIO CARRERA PINTO,Macrozona Surponiente / Av. Colín,3,0,0,0
+927,18 SUR & 3 PONIENTE,Macrozona Surponiente / Av. Colín,3,0,0,0
+928,2 NORTE,Macrozona Centro / Casco Histórico,3,0,0,0
+929,2 NORTE & 7 PONIENTE,Macrozona Centro / Casco Histórico,3,0,0,0
+930,2 ORIENTE & 3 NORTE,Macrozona Centro / Casco Histórico,3,0,0,0
+931,2 ORIENTE & BERNARDO O'HIGGINS,Macrozona Centro / Casco Histórico,3,0,0,0
+932,2 PONIENTE & MONSEÑOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,3,0,0,0
+933,20 NORTE,Macrozona Norte / Acceso Lircay,3,0,0,0
+934,22 ORIENTE & SANDOVAL,Macrozona Norte / Acceso Lircay,3,0,0,0
+935,23 NORTE,Macrozona Norte / Acceso Lircay,3,0,0,0
+936,27 ORIENTE,Macrozona Suroriente / Las Rastras,3,0,0,0
+937,3 ORIENTE & 4 NORTE,Macrozona Centro / Casco Histórico,3,0,0,0
+938,32 1/2 ORIENTE,Macrozona Suroriente / Las Rastras,3,0,0,0
+939,4 NORTE,Macrozona Centro / Casco Histórico,3,0,0,0
+940,4 ORIENTE,Macrozona Centro / Casco Histórico,3,0,0,0
+941,4 SUR & 8 ORIENTE,Macrozona Centro / Casco Histórico,3,0,0,0
+942,4 SUR & 9 ORIENTE,Macrozona Centro / Casco Histórico,3,0,0,0
+943,5 ORIENTE,Macrozona Centro / Casco Histórico,3,0,0,0
+944,7 NORTE,Macrozona Centro / Casco Histórico,3,0,0,0
+945,7 ORIENTE,Macrozona Centro / Casco Histórico,3,0,0,0
+946,CANCHA RAYADA & LIRCAY,Macrozona Centro / Casco Histórico,3,0,0,0
+947,MONSEÑOR MANUEL LARRAIN & SALVADOR ALLENDE,Macrozona Centro / Casco Histórico,3,0,0,0
+948,1 1/2 PONIENTE & 25 SUR,Macrozona Surponiente / Av. Colín,2,0,0,0
+949,1 NORTE & 2 Y 3 ORIENTE,Macrozona Centro / Casco Histórico,2,0,0,0
+950,1 PONIENTE & 1 SUR,Macrozona Centro / Casco Histórico,2,0,0,0
+951,1 PONIENTE & 1 Y 2 NORTE,Macrozona Centro / Casco Histórico,2,0,0,0
+952,1 PONIENTE & 2 NORTE,Macrozona Centro / Casco Histórico,2,0,0,0
+953,1 PONIENTE & 3 NORTE,Macrozona Centro / Casco Histórico,2,0,0,0
+954,1 SUR & PRESIDENTE SALVADOR ALLENDE GOSSENS,Macrozona Centro / Casco Histórico,2,0,0,0
+955,1 Y 2 NORTE & 7 ORIENTE,Macrozona Centro / Casco Histórico,2,0,0,0
+956,1 Y 2 PONIENTE & 4 NORTE,Macrozona Centro / Casco Histórico,2,0,0,0
+957,1 Y 2 SUR & 13 ORIENTE,Macrozona Centro / Casco Histórico,2,0,0,0
+958,10 NORTE,Macrozona Suroriente / Las Rastras,2,0,0,0
+959,10 NORTE & 22 ORIENTE,Macrozona Suroriente / Las Rastras,2,0,0,0
+960,10 ORIENTE,Macrozona Surponiente / Av. Colín,2,0,0,0
+961,11 ORIENTE & 5 NORTE,Macrozona Centro / Casco Histórico,2,0,0,0
+962,11 ORIENTE & 7 NORTE,Macrozona Centro / Casco Histórico,2,0,0,0
+963,11 ORIENTE & 8 SUR,Macrozona Centro / Casco Histórico,2,0,0,0
+964,11 ORIENTE & 9 SUR,Macrozona Centro / Casco Histórico,2,0,0,0
+965,12 SUR,Macrozona Surponiente / Av. Colín,2,0,0,0
+966,12 SUR & 32 ORIENTE,Macrozona Suroriente / Las Rastras,2,0,0,0
+967,13 SUR & 4 ORIENTE,Macrozona Surponiente / Av. Colín,2,0,0,0
+968,14 NORTE,Macrozona Norte / Acceso Lircay,2,0,0,0
+969,14 ORIENTE & 17 NORTE,Macrozona Norte / Acceso Lircay,2,0,0,0
+970,14 SUR & 20 ORIENTE,Macrozona Suroriente / Las Rastras,2,0,0,0
+971,14 SUR & 6 ORIENTE,Macrozona Surponiente / Av. Colín,2,0,0,0
+972,14 SUR & 9 1/2 ORIENTE,Macrozona Surponiente / Av. Colín,2,0,0,0
+973,15 1/2 PONIENTE,Macrozona Surponiente / Av. Colín,2,0,0,0
+974,15 ORIENTE & 4 SUR,Macrozona Suroriente / Las Rastras,2,0,0,0
+975,18 1/2 ORIENTE & 2 NORTE,Macrozona Suroriente / Las Rastras,2,0,0,0
+976,18 1/2 ORIENTE & ANDRES VACCARO,Macrozona Suroriente / Las Rastras,2,0,0,0
+977,18 DE ABRIL & LAS ROSAS,Macrozona Norte / Acceso Lircay,2,0,0,0
+978,18 ORIENTE,Macrozona Norte / Acceso Lircay,2,0,0,0
+979,18 ORIENTE & 3 NORTE,Macrozona Suroriente / Las Rastras,2,0,0,0
+980,18 ORIENTE & 7 SUR,Macrozona Suroriente / Las Rastras,2,0,0,0
+981,18 ORIENTE & MONSENOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,2,0,0,0
+982,2 NORTE & 2 PONIENTE,Macrozona Centro / Casco Histórico,2,0,0,0
+983,2 NORTE & 26 ORIENTE,Macrozona Centro / Casco Histórico,2,0,0,0
+984,2 NORTE & 31 1/2 ORIENTE,Macrozona Suroriente / Las Rastras,2,0,0,0
+985,2 ORIENTE,Macrozona Centro / Casco Histórico,2,0,0,0
+986,2 PONIENTE & ALAMEDA BERNARDO O'HIGGINS,Macrozona Centro / Casco Histórico,2,0,0,0
+987,20 ORIENTE & CIRCUNVALACION NORTE,Macrozona Suroriente / Las Rastras,2,0,0,0
+988,21 NORTE,Macrozona Suroriente / Las Rastras,2,0,0,0
+989,21 NORTE & 22 ORIENTE,Macrozona Norte / Acceso Lircay,2,0,0,0
+990,21 NORTE & 25 ORIENTE,Macrozona Suroriente / Las Rastras,2,0,0,0
+991,21 NORTE & SANDOVAL,Macrozona Norte / Acceso Lircay,2,0,0,0
+992,21 ORIENTE & 4 SUR,Macrozona Suroriente / Las Rastras,2,0,0,0
+993,21 PONIENTE & 29 SUR,Macrozona Surponiente / Av. Colín,2,0,0,0
+994,22 NORTE & RAMADILLAS DE LIRCAY,Macrozona Suroriente / Las Rastras,2,0,0,0
+995,22 ORIENTE & 8 SUR,Macrozona Suroriente / Las Rastras,2,0,0,0
+996,23 ORIENTE,Macrozona Suroriente / Las Rastras,2,0,0,0
+997,24 1/2 NORTE,Macrozona Suroriente / Las Rastras,2,0,0,0
+998,24 1/2 ORIENTE,Macrozona Suroriente / Las Rastras,2,0,0,0
+999,24 SUR & 8 PONIENTE,Macrozona Surponiente / Av. Colín,2,0,0,0
+1000,25 1/2 ORIENTE & SAN MIGUEL,Macrozona Norte / Acceso Lircay,2,0,0,0
+1001,25 ORIENTE & 3 NORTE,Macrozona Suroriente / Las Rastras,2,0,0,0
+1002,25 SUR,Macrozona Surponiente / Av. Colín,2,0,0,0
+1003,27 NORTE & 5 ORIENTE,Macrozona Surponiente / Av. Colín,2,0,0,0
+1004,3 1/2 NORTE & 30 ORIENTE,Macrozona Suroriente / Las Rastras,2,0,0,0
+1005,3 1/2 NORTE & 9 ORIENTE,Macrozona Centro / Casco Histórico,2,0,0,0
+1006,3 1/2 NORTE & SALVADOR ALLENDE,Macrozona Suroriente / Las Rastras,2,0,0,0
+1007,3 NORTE & 4 PONIENTE,Macrozona Centro / Casco Histórico,2,0,0,0
+1008,3 ORIENTE,Macrozona Centro / Casco Histórico,2,0,0,0
+1009,3 SUR & 7 ORIENTE,Macrozona Centro / Casco Histórico,2,0,0,0
+1010,3 Y 4 NORTE & 5 ORIENTE,Macrozona Centro / Casco Histórico,2,0,0,0
+1011,30 ORIENTE & 9 SUR,Macrozona Suroriente / Las Rastras,2,0,0,0
+1012,31 1/2 ORIENTE B,Macrozona Suroriente / Las Rastras,2,0,0,0
+1013,32 1/2 ORIENTE & 9 1/2 NORTE,Macrozona Suroriente / Las Rastras,2,0,0,0
+1014,32 1/2 ORIENTE A & 5 NORTE,Macrozona Suroriente / Las Rastras,2,0,0,0
+1015,32 ORIENTE & 6 SUR,Macrozona Suroriente / Las Rastras,2,0,0,0
+1016,38 ORIENTE & SAN MIGUEL,Macrozona Suroriente / Las Rastras,2,0,0,0
+1017,4 1/2 NORTE B,Macrozona Suroriente / Las Rastras,2,0,0,0
+1018,4 NORTE & 5 Y 6 ORIENTE,Macrozona Surponiente / Av. Colín,2,0,0,0
+1019,4 NORTE & 6 Y 7 ORIENTE,Macrozona Centro / Casco Histórico,2,0,0,0
+1020,4 NORTE & 9 ORIENTE,Macrozona Centro / Casco Histórico,2,0,0,0
+1021,4 NORTE & 9 Y 10 ORIENTE,Macrozona Centro / Casco Histórico,2,0,0,0
+1022,4 SUR,Macrozona Centro / Casco Histórico,2,0,0,0
+1023,5 NORTE,Macrozona Centro / Casco Histórico,2,0,0,0
+1024,5 NORTE & 5 PONIENTE,Macrozona Centro / Casco Histórico,2,0,0,0
+1025,5 ORIENTE & CIRCUNVALACION NORTE,Macrozona Norte / Acceso Lircay,2,0,0,0
+1026,5 PONIENTE & ARTURO PRAT,Macrozona Surponiente / Av. Colín,2,0,0,0
+1027,6 NORTE & 9 ORIENTE,Macrozona Centro / Casco Histórico,2,0,0,0
+1028,6 PONIENTE & CARLOS SCHORR,Macrozona Centro / Casco Histórico,2,0,0,0
+1029,6 SUR & 7 ORIENTE,Macrozona Centro / Casco Histórico,2,0,0,0
+1030,8 1/2 SUR,Macrozona Suroriente / Las Rastras,2,0,0,0
+1031,8 ORIENTE & BERNARDO O'HIGGINS,Macrozona Surponiente / Av. Colín,2,0,0,0
+1032,8 SUR & PUERTAS NEGRAS,Macrozona Suroriente / Las Rastras,2,0,0,0
+1033,9 ORIENTE & MONSENOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,2,0,0,0
+1034,ALAMEDA BERNARDO O'HIGGINS & CARDENAL RAUL SILVA HENRIQUEZ,Macrozona Centro / Casco Histórico,2,0,0,0
+1035,CARLOS SCHORR & CIRCUNVALACION,Macrozona Surponiente / Av. Colín,2,0,0,0
+1036,CARLOS SCHORR & EL ARENAL,Macrozona Centro / Casco Histórico,2,0,0,0
+1037,ESTACIONAMIENTOS SUPERMERCADO JUMBO,Macrozona Centro / Casco Histórico,2,0,0,0
+1038,ESTACIONAMIENTOS SUPERMERCADO LIDER LAS RASTRAS,Macrozona Suroriente / Las Rastras,2,0,0,0
+1039,1 1/2 PONIENTE & 12 NORTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1040,1 1/2 PONIENTE & 14 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1041,1 1/2 PONIENTE & 20 Y 21 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1042,1 1/2 PONIENTE A & 16 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1043,1 1/2 SUR & PADRE GUIDO LIBRETT,Macrozona Centro / Casco Histórico,1,0,0,0
+1044,1 NORTE & 1 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1045,1 NORTE & 1 Y 2 PONIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1046,1 NORTE & 13 Y 14 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1047,1 NORTE & 15 Y 16 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1048,1 NORTE & 30 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1049,1 NORTE & 4 PONIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1050,1 NORTE & 7 Y 8 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1051,1 NORTE & 9 Y 10,Macrozona Centro / Casco Histórico,1,0,0,0
+1052,1 NORTE & CARDENAL RAUL SILVA HENRIQUEZ,Macrozona Centro / Casco Histórico,1,0,0,0
+1053,1 NORTE & CIRCUNVALACION,Macrozona Centro / Casco Histórico,1,0,0,0
+1054,1 NORTE & MONSENOR MANUEL LARRAIN,Macrozona Norte / Acceso Lircay,1,0,0,0
+1055,1 NORTE & PRESIDENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1056,1 NORTE & PRESIDENTE SALVADOR ALLENDE,Macrozona Centro / Casco Histórico,1,0,0,0
+1057,1 ORIENTE & 1 Y 2 SUR,Macrozona Centro / Casco Histórico,1,0,0,0
+1058,1 ORIENTE & 11 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1059,1 ORIENTE & 7 SUR,Macrozona Centro / Casco Histórico,1,0,0,0
+1060,1 ORIENTE & ALAMEDA BERNARDO O'HIGGINS,Macrozona Centro / Casco Histórico,1,0,0,0
+1061,1 ORIENTE & PIDUCO,Macrozona Surponiente / Av. Colín,1,0,0,0
+1062,1 ORIENTE & SIETE SUR,Macrozona Centro / Casco Histórico,1,0,0,0
+1063,1 PONIENTE & 26 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1064,1 PONIENTE & 5 1/2 NORTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1065,1 SUR & 11 Y 12 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1066,1 SUR & 23 1/2 ORIENTE A,Macrozona Suroriente / Las Rastras,1,0,0,0
+1067,1 SUR & 4 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1068,1 SUR & 8 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1069,1 SUR & 9 Y 10 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1070,1 SUR & CARDENAL RAUL SILVA HENRIQUEZ,Macrozona Centro / Casco Histórico,1,0,0,0
+1071,1 SUR & CIRCUNVALACION,Macrozona Centro / Casco Histórico,1,0,0,0
+1072,1 SUR 1 NORTE & 2 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1073,1 Y 2 NORTE & 14 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1074,1 Y 2 NORTE & 3 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1075,1 Y 2 NORTE & 5 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1076,1 Y 2 NORTE & 9 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1077,1 Y 2 PONIENTE & 2 SUR,Macrozona Centro / Casco Histórico,1,0,0,0
+1078,1 Y 2 SUR & 12 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1079,1 Y 2 SUR & 14 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1080,1 Y 2 SUR & 5 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1081,1 Y 2 SUR & 7 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1082,10 1/2 ORIENTE B & 19 NORTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1083,10 1/2 PONIENTE & 19 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1084,10 1/2 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1085,10 1/2 SUR & 11 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1086,10 1/2 SUR & 18 1/2 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1087,10 1/2 SUR & 30 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1088,10 NORTE & 10 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1089,10 NORTE & 32 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1090,10 NORTE & 6 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1091,10 ORIENTE & 13 1/2 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1092,10 ORIENTE & 13 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1093,10 ORIENTE & 14 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1094,10 ORIENTE & 15 1/2 SUR,Macrozona Centro / Casco Histórico,1,0,0,0
+1095,10 ORIENTE & 15 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1096,10 ORIENTE & 18 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1097,10 ORIENTE & CARABINERO JOSE MALDONADO,Macrozona Centro / Casco Histórico,1,0,0,0
+1098,"10 SUR """"A"""" & 27 ORIENTE",Macrozona Suroriente / Las Rastras,1,0,0,0
+1099,10 SUR & 33 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1100,10 Y 11 ORIENTE & 11 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1101,10 Y 11 ORIENTE & 3 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1102,11 1/2 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1103,11 1/2 ORIENTE & 8 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1104,11 1/2 ORIENTE B & 20 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1105,11 1/2 ORIENTE D,Macrozona Norte / Acceso Lircay,1,0,0,0
+1106,11 1/2 ORIENTE D & 20 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1107,11 1/2 PONIENTE & 20 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1108,11 1/2 PONIENTE & 7 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1109,11 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1110,11 NORTE & 32 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1111,11 NORTE & 5 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1112,11 NORTE & DIAG ONCE Y MEDIO NORTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1113,11 ORIENTE & 12 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1114,11 ORIENTE & 16 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1115,11 ORIENTE & 18 SUR,Macrozona Norte / Acceso Lircay,1,0,0,0
+1116,11 ORIENTE & 3 1/2 NORTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1117,11 ORIENTE & 5 Y 6 NORTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1118,11 ORIENTE & 9 1/2 SUR,Macrozona Centro / Casco Histórico,1,0,0,0
+1119,11 ORINTE & 4 NORTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1120,11 PONIENTE & 13 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1121,11 PONIENTE & 19 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1122,11 SUR & 21 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1123,11 SUR & 27 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1124,11 SUR & 30 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1125,11 SUR & 9 1/2PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1126,11 Y 12 ORIENTE & 4 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1127,12 1/2 NORTE & 4 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1128,12 1/2 ORIENTE & 17 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1129,12 1/2 ORIENTE C,Macrozona Norte / Acceso Lircay,1,0,0,0
+1130,12 1/2 SUR,Macrozona Centro / Casco Histórico,1,0,0,0
+1131,12 1/2 SUR & 12 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1132,12 1/2 SUR & 6 1/2 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1133,12 ORIENTE & 17 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1134,12 ORIENTE & 2 Y 3 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1135,12 ORIENTE & 5 SUR,Macrozona Centro / Casco Histórico,1,0,0,0
+1136,12 ORIENTE & 8 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1137,12 ORIENTE & LIRCAY,Macrozona Norte / Acceso Lircay,1,0,0,0
+1138,12 SUR & 21 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1139,12 SUR & 3 PONIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1140,12 SUR & 31 1/2 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1141,12 Y 11 ORIENTE & 2 NORTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1142,12 Y 13 ORIENTE & 3 SUR,Macrozona Centro / Casco Histórico,1,0,0,0
+1143,13 1/2 ORIENTE & 14 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1144,13 1/2 ORIENTE & 14 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1145,13 1/2 PONIENTE & 29 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1146,13 1/2 SUR & 14 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1147,13 1/2 SUR & 6 PONIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1148,13 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1149,13 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1150,13 ORIENTE & 17 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1151,13 ORIENTE & 5 SUR,Macrozona Centro / Casco Histórico,1,0,0,0
+1152,13 ORIENTE & 6 NORTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1153,13 ORIENTE & IGNACIO CARRERA PINTO,Macrozona Surponiente / Av. Colín,1,0,0,0
+1154,13 ORIENTE & MONSENOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,1,0,0,0
+1155,13 ORIENTE & MONSEÑOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,1,0,0,0
+1156,13 ORIENTE C,Macrozona Norte / Acceso Lircay,1,0,0,0
+1157,13 PONIENTE & 21 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1158,13 SUR & 31 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1159,13 SUR & 6 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1160,14 1/2 PONIENTE & 20 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1161,14 1/2 SUR & 30 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1162,14 NORTE & 9 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1163,14 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1164,14 ORIENTE & 9 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1165,14 ORIENTE & BERNARDO O'HIGGINS,Macrozona Centro / Casco Histórico,1,0,0,0
+1166,14 ORIENTE & LIRCAY,Macrozona Norte / Acceso Lircay,1,0,0,0
+1167,14 PONIENTE & 19 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1168,14 PONIENTE & 21 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1169,14 PONIENTE & 25 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1170,14 PONIENTE & 29 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1171,14 PONIENTE & 30 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1172,14 SUR & 15 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1173,14 SUR & 2 1/2 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1174,14 SUR & 4 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1175,14 SUR & 7 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1176,14 SUR & PRESIDENTE SALVADOR ALLENDE GOSSENS,Macrozona Surponiente / Av. Colín,1,0,0,0
+1177,14 SUR & SALVADOR ALLENDE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1178,15 1/2 NORTE B & 7 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1179,15 1/2 ORIENTE & 6 NORTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1180,15 1/2 PONIENTE & 18 1/2 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1181,15 1/2 PONIENTE A & 17 1/2 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1182,15 1/2 SUR A & 31 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1183,15 NORTE & 5 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1184,15 ORIENTE & 15 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1185,15 ORIENTE & 17 1/2 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1186,15 ORIENTE & 2 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1187,15 SUR & 4 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1188,15 SUR & 6 PONIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1189,15 SUR & 7 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1190,16 1/2 NORTE B,Macrozona Norte / Acceso Lircay,1,0,0,0
+1191,16 1/2 ORIENTE & 6 NORTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1192,16 1/2 ORIENTE & 7 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1193,16 1/2 SUR & IGNACIO CARRERA PINTO,Macrozona Centro / Casco Histórico,1,0,0,0
+1194,16 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1195,16 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1196,16 ORIENTE & 17 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1197,16 ORIENTE & 3 1/2 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1198,16 ORIENTE & 9 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1199,16 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1200,16 SUR & 2 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1201,16 SUR & 5 PONIENTE A,Macrozona Surponiente / Av. Colín,1,0,0,0
+1202,16 SUR & 6 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1203,16 SUR & 7 1/2 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1204,16 SUR & 7 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1205,16 Y 16 1/2 ORIENTE & 7 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1206,17 1/2 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1207,17 1/2 NORTE & 17 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1208,17 NORTE & 17 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1209,17 NORTE & 20 NORTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1210,17 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1211,17 ORIENTE & MONSEÑOR MANUEL LARRAIN,Macrozona Suroriente / Las Rastras,1,0,0,0
+1212,17 PONIENTE & 20 1/2 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1213,17 PONIENTE & 26 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1214,17 Y 18 ORIENTE & 6 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1215,18 1/2 NORTE A,Macrozona Centro / Casco Histórico,1,0,0,0
+1216,18 1/2 NORTE B,Macrozona Norte / Acceso Lircay,1,0,0,0
+1217,18 1/2 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1218,18 1/2 ORIENTE & 23 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1219,18 1/2 ORIENTE & SAN MIGUEL,Macrozona Suroriente / Las Rastras,1,0,0,0
+1220,18 NORTE & 6 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1221,18 NORTE B & 5 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1222,18 ORIENTE & 2 1/2 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1223,18 ORIENTE & 2 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1224,18 ORIENTE & 7 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1225,18 ORIENTE & 9 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1226,18 ORIENTE & 9 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1227,18 ORIENTE & MONSEÑOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,1,0,0,0
+1228,18 PONIENTE & 26 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1229,18 PONIENTE & 26 SUR C,Macrozona Surponiente / Av. Colín,1,0,0,0
+1230,18 SUR & 2 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1231,18 SUR & 3 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1232,18 SUR & 8 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1233,18 SUR & 9 1/2 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1234,18 SUR & CARDENAL RAUL SILVA HENRIQUEZ,Macrozona Centro / Casco Histórico,1,0,0,0
+1235,18 SUR & LOS CIRUELOS,Macrozona Surponiente / Av. Colín,1,0,0,0
+1236,18 Y 16 1/2 ORIENTE & 7 NORTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1237,19 1/2 NORTE & 5 1/2 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1238,19 1/2 PONIENTE & 29 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1239,19 1/2 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1240,19 1/2 SUR & IGNACIO CARRERA PINTO,Macrozona Surponiente / Av. Colín,1,0,0,0
+1241,19 NORTE & 2 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1242,19 NORTE & 6 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1243,19 NORTE A,Macrozona Norte / Acceso Lircay,1,0,0,0
+1244,19 NORTE A & 22 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1245,19 NORTE C,Macrozona Norte / Acceso Lircay,1,0,0,0
+1246,19 ORIENTE & 8 1/2 SUR A,Macrozona Centro / Casco Histórico,1,0,0,0
+1247,19 SUR & 2 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1248,19 SUR & 3 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1249,19 SUR & 4 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1250,19 SUR & 8 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1251,19 SUR & 9 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1252,2 1/2 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1253,2 1/2 NORTE & 24 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1254,2 1/2 NORTE & 30 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1255,2 1/2 NORTE & 31 1/2 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1256,2 1/2 NORTE & 5 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1257,2 1/2 NORTE & CIRCUNVALACION,Macrozona Suroriente / Las Rastras,1,0,0,0
+1258,2 1/2 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1259,2 1/2 PONIENTE A,Macrozona Surponiente / Av. Colín,1,0,0,0
+1260,2 NORTE & 36 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1261,2 NORTE & 42 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1262,2 NORTE & 5 PONIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1263,2 NORTE & 6 NORTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1264,2 NORTE & 6 Y 7 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1265,2 NORTE & 9 Y 8 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1266,2 NORTE & CIRCUNVALACION ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1267,2 NORTE & MONSEÑOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,1,0,0,0
+1268,2 ORIENTE & 6 SUR,Macrozona Centro / Casco Histórico,1,0,0,0
+1269,2 PONIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1270,2 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1271,2 PONIENTE & 2 Y 3 NORTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1272,2 PONIENTE & 5 1/2 NORTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1273,2 PONIENTE & ISIDOR0 DEL SOLAR,Macrozona Centro / Casco Histórico,1,0,0,0
+1274,2 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1275,2 SUR & 5 Y 6 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1276,2 SUR & 6 Y 7 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1277,2 SUR & 8 Y 7 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1278,2 SUR & CARLOS SCHORR,Macrozona Centro / Casco Histórico,1,0,0,0
+1279,2 SUR & SAN MIGUEL,Macrozona Suroriente / Las Rastras,1,0,0,0
+1280,2 Y 3 NORTE & 7 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1281,2 Y 3 PONIENTE & 3 NORTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1282,2 Y 3 SUR & 6 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1283,20 1/2 NORTE & 24 1/2 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1284,20 1/2 NORTE B,Macrozona Norte / Acceso Lircay,1,0,0,0
+1285,20 1/2 NORTE C,Macrozona Norte / Acceso Lircay,1,0,0,0
+1286,20 NORTE D,Macrozona Norte / Acceso Lircay,1,0,0,0
+1287,20 ORIENTE & VILLA VIALIDAD,Macrozona Suroriente / Las Rastras,1,0,0,0
+1288,20 SUR & 8 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1289,21 1/2 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1290,21 1/2 NORTE & 7 ORIENTE C,Macrozona Norte / Acceso Lircay,1,0,0,0
+1291,21 1/2 NORTE & QUINTA LOS ANGELES,Macrozona Norte / Acceso Lircay,1,0,0,0
+1292,21 1/2 SUR & 5 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1293,21 NORTE & 27 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1294,21 NORTE & 5 1/2 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1295,21 NORTE & 6 ORIENTE B,Macrozona Norte / Acceso Lircay,1,0,0,0
+1296,21 ORIENTE & 26 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1297,21 ORIENTE & 8SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1298,21 ORIENTE & SANDOVAL,Macrozona Norte / Acceso Lircay,1,0,0,0
+1299,21 PONIENTE & 22 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1300,21 PONIENTE & 26 Y 27 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1301,21 PONIENTE & 27 Y 29 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1302,21 PONIENTE & 28 1/2 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1303,21 PONIENTE A & 28 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1304,22 1/2 NORTE A & 28 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1305,22 1/2 NORTE B,Macrozona Suroriente / Las Rastras,1,0,0,0
+1306,22 1/2 ORIENTE & 3 1/2 NORTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1307,22 NORTE & 24 1/2 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1308,22 NORTE & 25 1/2 ORIENTE A,Macrozona Norte / Acceso Lircay,1,0,0,0
+1309,22 NORTE & 27 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1310,22 NORTE & 28 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1311,22 NORTE & 32 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1312,22 NORTE & 5 1/2 ORIENTE G,Macrozona Norte / Acceso Lircay,1,0,0,0
+1313,22 NORTE & 8 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1314,22 NORTE & RAMADILLA DE LIRCAY,Macrozona Suroriente / Las Rastras,1,0,0,0
+1315,22 NORTE A & 22 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1316,22 NORTE A & 38 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1317,22 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1318,22 ORIENTE & 3 1/2 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1319,22 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1320,23 1/2 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1321,23 1/2 NORTE & SAN VALENTIN,Macrozona Centro / Casco Histórico,1,0,0,0
+1322,23 1/2 NORTE A & 25 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1323,23 1/2 NORTE B & 31 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1324,23 1/2 ORIENTE & 5 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1325,23 1/2 PONIENTE A & 28 1/2 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1326,23 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1327,23 NORTE & 28 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1328,23 NORTE & 5 1/2 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1329,23 ORIENTE & 23 ORIENTE C,Macrozona Suroriente / Las Rastras,1,0,0,0
+1330,23 ORIENTE & 6 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1331,23 ORIENTE & SAN MIGUELO,Macrozona Suroriente / Las Rastras,1,0,0,0
+1332,23 SUR & COLIN,Macrozona Surponiente / Av. Colín,1,0,0,0
+1333,24 1/2 NORTE & 30 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1334,24 1/2 NORTE & 5 1/2 ORIENTE I,Macrozona Norte / Acceso Lircay,1,0,0,0
+1335,24 1/2 NORTE & RMADILLAS DE LIURCAY,Macrozona Suroriente / Las Rastras,1,0,0,0
+1336,24 1/2 NORTE C & 31 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1337,24 1/2 PONIENTE & 6 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1338,24 NORTE & 25 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1339,24 NORTE & 7 1/2 ORIENTE A,Macrozona Norte / Acceso Lircay,1,0,0,0
+1340,24 NORTE & RAMADILLAS DE LIRCAY,Macrozona Centro / Casco Histórico,1,0,0,0
+1341,24 NORTE A & 3 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1342,24 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1343,24 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1344,24 SUR & IGNACIO CARRERA PINTO,Macrozona Surponiente / Av. Colín,1,0,0,0
+1345,25 1/2 NORTE & 31 1/2 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1346,25 1/2 SUR A & 5 1/2 PONIENTE A,Macrozona Surponiente / Av. Colín,1,0,0,0
+1347,25 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1348,25 NORTE & 26 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1349,25 NORTE & 27 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1350,25 NORTE & 5 1/2 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1351,25 ORIENTE & SAN MIGUEL,Macrozona Suroriente / Las Rastras,1,0,0,0
+1352,25 ORIENTE A,Macrozona Suroriente / Las Rastras,1,0,0,0
+1353,25 SUR & 3 1/2 ORIENTE A,Macrozona Surponiente / Av. Colín,1,0,0,0
+1354,25 SUR & 4 ORIENTE C,Macrozona Surponiente / Av. Colín,1,0,0,0
+1355,25 SUR & 5 1/2 PONIENTE B,Macrozona Surponiente / Av. Colín,1,0,0,0
+1356,25 SUR & 5 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1357,25 SUR & 6 1/2 PONIENTE C,Macrozona Surponiente / Av. Colín,1,0,0,0
+1358,25 SUR & 6 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1359,26 1/2 ORIENTE & 6 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1360,26 NORTE & 5 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1361,26 SUR & 3 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1362,26 SUR & 4 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1363,26 SUR & 4 PONIENTE B,Macrozona Surponiente / Av. Colín,1,0,0,0
+1364,26 SUR & 5 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1365,26 SUR & 9 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1366,27 1/2 SUR A & IGNACIO CARRERA PINTO,Macrozona Surponiente / Av. Colín,1,0,0,0
+1367,27 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1368,27 SUR & 5 1/2 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1369,28 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1370,28 NORTE & 5 1/2 ORIENTE D,Macrozona Norte / Acceso Lircay,1,0,0,0
+1371,28 NORTE A,Macrozona Norte / Acceso Lircay,1,0,0,0
+1372,28 NORTE C & 5 1/2 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1373,28 NORTE C & 5 ORIENTE C,Macrozona Norte / Acceso Lircay,1,0,0,0
+1374,28 ORIENTE & 4 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1375,28 ORIENTE & 9 SUR,Macrozona Centro / Casco Histórico,1,0,0,0
+1376,28 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1377,28 SUR & IGNACIO CARRERA PINTO,Macrozona Surponiente / Av. Colín,1,0,0,0
+1378,29 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1379,3 NORTE & 3 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1380,3 NORTE & 7 PONIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1381,3 NORTE & 9 1/2 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1382,3 NORTE & LAS RASTRAS,Macrozona Suroriente / Las Rastras,1,0,0,0
+1383,3 ORIENTE & 3 Y 4 SUR,Macrozona Centro / Casco Histórico,1,0,0,0
+1384,3 ORIENTE & MONSEÑOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,1,0,0,0
+1385,3 PONIENTE & ALAMEDA BERNARDO O'HIGGINS,Macrozona Centro / Casco Histórico,1,0,0,0
+1386,3 SUR,Macrozona Centro / Casco Histórico,1,0,0,0
+1387,3 SUR & PADRE GUIDO LEBRET,Macrozona Centro / Casco Histórico,1,0,0,0
+1388,3 SUR & SALVADOR ALLENDE,Macrozona Centro / Casco Histórico,1,0,0,0
+1389,3 Y 4 SUR & 5 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1390,30 1/2 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1391,30 ORIENTE & 5 1/2 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1392,30 ORIENTE & 5 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1393,30 ORIENTE & 6 1/2 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1394,30 ORIENTE & 6 1/2 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1395,30 ORIENTE & 7 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1396,30 ORIENTE & 9 1/2 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1397,30 SUR & IGNACIO CARRERA PINTO,Macrozona Surponiente / Av. Colín,1,0,0,0
+1398,31 1/2 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1399,31 1/2 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1400,31 1/2 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1401,31 1/2 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1402,"31 1/2 ORIENTE """"B"""" & 6 1/2 SUR A",Macrozona Suroriente / Las Rastras,1,0,0,0
+1403,31 1/2 ORIENTE & 4 SUR,Macrozona Centro / Casco Histórico,1,0,0,0
+1404,31 1/2 ORIENTE & 6 1/2 SUR B,Macrozona Suroriente / Las Rastras,1,0,0,0
+1405,31 1/2 ORIENTE A,Macrozona Suroriente / Las Rastras,1,0,0,0
+1406,31 1/2 ORIENTE A & 5 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1407,31 ORIENTE & 4 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1408,31 ORIENTE & 4 NORTE A,Macrozona Suroriente / Las Rastras,1,0,0,0
+1409,31 ORIENTE & 4 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1410,31 ORIENTE & 7 1/2 SUR,Macrozona Centro / Casco Histórico,1,0,0,0
+1411,31 ORIENTE & 8 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1412,31 SUR & 9 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1413,31 SUR & COLIN,Macrozona Surponiente / Av. Colín,1,0,0,0
+1414,31| ORIENTE & 8 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1415,32 1/2 ORIENTE & 8 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1416,32 1/2 ORIENTE A & 9 1/2 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1417,"32 1/2 ORIENTE A & 9 1/2 NORTE """"C""""",Macrozona Suroriente / Las Rastras,1,0,0,0
+1418,32 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1419,33 ORIENTE & 6 1/2 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1420,33 ORIENTE C,Macrozona Suroriente / Las Rastras,1,0,0,0
+1421,33 ORIENTE C & 7 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1422,33 ORIENTER C & 8 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1423,"34 1/2 ORIENTE & 7 1/2 SUR """"A""""",Macrozona Suroriente / Las Rastras,1,0,0,0
+1424,34 1/2 ORIENTE & 7 SUR A,Macrozona Suroriente / Las Rastras,1,0,0,0
+1425,34 1/2 ORIENTE B & 5 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1426,34 ORIENTE & 8 1/2 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1427,35 1/2 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1428,35 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1429,35 ORIENTE & 5 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1430,36 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1431,36 ORIENTE & 8 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1432,38 1/2 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1433,38 1/2 ORIENTE & 6 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1434,38 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1435,4 1/2 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1436,4 1/2 ORIENTE & FORTALEZA,Macrozona Norte / Acceso Lircay,1,0,0,0
+1437,4 1/2 PONIENTE & CARLOS SCHORR,Macrozona Centro / Casco Histórico,1,0,0,0
+1438,4 1/2 SUR & LAS RASTRAS,Macrozona Suroriente / Las Rastras,1,0,0,0
+1439,4 NORTE & 6 Y 7 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1440,4 NORTE & 8 NORTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1441,4 NORTE & 8 Y 9 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1442,4 NORTE & 9 1/2 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1443,4 NORTE & ALAMEDA,Macrozona Centro / Casco Histórico,1,0,0,0
+1444,4 NORTE & BALNEARIO RIO CLARO,Macrozona Centro / Casco Histórico,1,0,0,0
+1445,4 NORTE & CIRCUNVALACION TREINTA ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1446,4 NORTE & ISIDOR0 DEL SOLAR,Macrozona Centro / Casco Histórico,1,0,0,0
+1447,4 NORTE & ISIDORA DEL SOLAR,Macrozona Centro / Casco Histórico,1,0,0,0
+1448,4 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1449,4 PONIENTE & 6 1/2 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1450,4 PONIENTE & 8 SUR,Macrozona Surponiente / Av. Colín,1,0,0,0
+1451,4 PONIENTE & EL ARENAL,Macrozona Centro / Casco Histórico,1,0,0,0
+1452,4 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1453,4 SUR & 9 Y 10 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1454,4 Y 3 NORTE & 5 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1455,4 Y 5 NORTE & 5 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1456,4 Y 5 NORTE & 9 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1457,45 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1458,45 ORIENTE & 9 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1459,5 1/2 NORTE & CANAL DE LA LUZ,Macrozona Centro / Casco Histórico,1,0,0,0
+1460,5 1/2 ORIENTE G,Macrozona Norte / Acceso Lircay,1,0,0,0
+1461,5 1/2 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1462,5 1/2 PONIENTE & 5 Y 6 NORTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1463,5 1/2 PONIENTE & LOS MEMBRILLOS,Macrozona Centro / Casco Histórico,1,0,0,0
+1464,5 METROS & CIRCUNVALACION TREINTA ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1465,5 NORTE & 7 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1466,5 NORTE & SALVADOR ALLENDE,Macrozona Centro / Casco Histórico,1,0,0,0
+1467,5 ORIENTE & 6 ORIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1468,5 ORIENTE & 7 SUR,Macrozona Centro / Casco Histórico,1,0,0,0
+1469,5 ORIENTE & 8 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1470,5 ORIENTE & LIRCAY,Macrozona Norte / Acceso Lircay,1,0,0,0
+1471,5 ORIENTE & PROSPERIDAD,Macrozona Norte / Acceso Lircay,1,0,0,0
+1472,5 ORIENTE D & ESPERANZA,Macrozona Norte / Acceso Lircay,1,0,0,0
+1473,5 ORIENTE F & PROSPERIDAD,Macrozona Norte / Acceso Lircay,1,0,0,0
+1474,5 PONIENTE & ALAMEDA BERNARDO O'HIGGINS,Macrozona Surponiente / Av. Colín,1,0,0,0
+1475,5 SUR & 9 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1476,5 Y 6 NORTE & 8 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1477,55 ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1478,6 1/2 NORTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1479,6 1/2 PONIENTE A & VEINTISEIS,Macrozona Surponiente / Av. Colín,1,0,0,0
+1480,6 1/2 SUR A,Macrozona Suroriente / Las Rastras,1,0,0,0
+1481,6 NORTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1482,6 NORTE & SALVADOR ALLENDE,Macrozona Centro / Casco Histórico,1,0,0,0
+1483,6 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1484,6 ORIENTE & 6 SUR,Macrozona Centro / Casco Histórico,1,0,0,0
+1485,6 ORIENTE & CIRCUNVALACION,Macrozona Norte / Acceso Lircay,1,0,0,0
+1486,6 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1487,6 PONIENTE & BERNARDO O'HIGGINS,Macrozona Centro / Casco Histórico,1,0,0,0
+1488,6 PONIENTE & EL ARENAL,Macrozona Centro / Casco Histórico,1,0,0,0
+1489,6 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1490,6 SUR & SALVADOR ALLENDE,Macrozona Centro / Casco Histórico,1,0,0,0
+1491,7 1/2 NORTE A,Macrozona Suroriente / Las Rastras,1,0,0,0
+1492,7 1/2 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1493,7 1/2 PONIENTE,Macrozona Surponiente / Av. Colín,1,0,0,0
+1494,7 1/2 SUR B,Macrozona Suroriente / Las Rastras,1,0,0,0
+1495,7 NORTE & 9 1/2 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1496,7 NORTE & CANCHA RAYADA,Macrozona Centro / Casco Histórico,1,0,0,0
+1497,7 NORTE & LAS RASTRAS,Macrozona Suroriente / Las Rastras,1,0,0,0
+1498,7 NORTE & PATIO 2 MACROFERIA,Macrozona Suroriente / Las Rastras,1,0,0,0
+1499,7 NORTE & VILLA LOS CONDORES,Macrozona Centro / Casco Histórico,1,0,0,0
+1500,7 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1501,7 ORIENTE & MONSENOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,1,0,0,0
+1502,7 ORIENTE & SUR,Macrozona Centro / Casco Histórico,1,0,0,0
+1503,7 PONIENTE & 8 NORTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1504,7 SUR & 8 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1505,7 SUR & 9 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1506,7 SUR & PRESIDENTE SALVADOR ALLENDE GOSSENS,Macrozona Centro / Casco Histórico,1,0,0,0
+1507,8 1/2 SUR B,Macrozona Suroriente / Las Rastras,1,0,0,0
+1508,8 NORTE & 8 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1509,8 ORIENTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1510,8 ORIENTE & ALAMEDA BERNARDO O'HIGGINS,Macrozona Centro / Casco Histórico,1,0,0,0
+1511,8 ORIENTE & CANCHA RAYADA,Macrozona Centro / Casco Histórico,1,0,0,0
+1512,8 SUR,Macrozona Centro / Casco Histórico,1,0,0,0
+1513,8 SUR & CAMINO PUERTAS NEGRAS,Macrozona Suroriente / Las Rastras,1,0,0,0
+1514,8 SUR & CAMINO SAN MIGUEL,Macrozona Suroriente / Las Rastras,1,0,0,0
+1515,9 1/2 NORTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1516,"9 1/2 NORTE """"C"""" & LAS RASTRAS",Macrozona Suroriente / Las Rastras,1,0,0,0
+1517,9 1/2 NORTE C & LOS PATOS,Macrozona Norte / Acceso Lircay,1,0,0,0
+1518,9 1/2 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1519,9 1/2 ORIENTE & ALAMEDA BERNARDO O'HIGGINS,Macrozona Surponiente / Av. Colín,1,0,0,0
+1520,9 1/2 SUR & PRESIDENTE SALVADOR ALLENDE GOSSENS,Macrozona Suroriente / Las Rastras,1,0,0,0
+1521,9 NORTE & 9 Y 10 ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1522,9 NORTE A,Macrozona Suroriente / Las Rastras,1,0,0,0
+1523,9 ORIENTE & VICENTE ROSALES PEREZ,Macrozona Surponiente / Av. Colín,1,0,0,0
+1524,9 SUR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1525,ALTO DE LIRCAY,Macrozona Surponiente / Av. Colín,1,0,0,0
+1526,ALTO LAS CRUCES & SAN MIGUEL,Macrozona Suroriente / Las Rastras,1,0,0,0
+1527,ANDRES VACARO,Macrozona Suroriente / Las Rastras,1,0,0,0
+1528,ANDRES VACCARO & MONSENOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,1,0,0,0
+1529,ANDRES VACCARO & MONSEÑOR MANUEL LARRAIN,Macrozona Suroriente / Las Rastras,1,0,0,0
+1530,BAJO ALTO LAS CRUCES,Macrozona Suroriente / Las Rastras,1,0,0,0
+1531,"BALNEARIO RIO CLARO, RIBERA ORIENTE",Macrozona Centro / Casco Histórico,1,0,0,0
+1532,BERNARDO O'HIGGINS,Macrozona Centro / Casco Histórico,1,0,0,0
+1533,BERNARDO O'HIGGINS & CANAL DE LA LUZ,Macrozona Norte / Acceso Lircay,1,0,0,0
+1534,BERNARDO O'HIGGINS & ISIDORO DEL SOLAR,Macrozona Centro / Casco Histórico,1,0,0,0
+1535,CACERIOS DE LIRCAY,Macrozona Norte / Acceso Lircay,1,0,0,0
+1536,CALLEJON SAN ANTONIO SUR & CAMINO PUERTAS NEGRAS,Macrozona Suroriente / Las Rastras,1,0,0,0
+1537,CALLEJON UNO NORTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1538,CAMINO A LA VIÑA,Macrozona Suroriente / Las Rastras,1,0,0,0
+1539,CAMINO A LA VIÑA & LAS RASTRAS,Macrozona Suroriente / Las Rastras,1,0,0,0
+1540,CAMINO EL AGUA & LAS RASTRAS,Macrozona Suroriente / Las Rastras,1,0,0,0
+1541,CAMINO INTERIOR LOS CONQUISTADORES DE PORVENIR,Macrozona Suroriente / Las Rastras,1,0,0,0
+1542,CAMINO LAS RASTRAS & SAN MIGUEL,Macrozona Suroriente / Las Rastras,1,0,0,0
+1543,CAMINO LOTEO TEJAS VERDES Nº 27,Macrozona Centro / Casco Histórico,1,0,0,0
+1544,CAMINO PUERTAS NEGRAS,Macrozona Suroriente / Las Rastras,1,0,0,0
+1545,CANAL DE LA LUZ & HUILLIBORGOA,Macrozona Centro / Casco Histórico,1,0,0,0
+1546,CANCHA RAYADA,Macrozona Centro / Casco Histórico,1,0,0,0
+1547,CANCHA RAYADA & ONCE ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1548,CARDENAL RAUL SILVA HENRIQUEZ & MONSEÑOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,1,0,0,0
+1549,CARLOS SCHORR & IGNACIO CARRERA PINTO,Macrozona Surponiente / Av. Colín,1,0,0,0
+1550,CARLOS SCHORR & MONSEÑOR MANUEL LARRAIN,Macrozona Centro / Casco Histórico,1,0,0,0
+1551,CARLOS SCHORR & PADRE GUIDO LEBRET,Macrozona Surponiente / Av. Colín,1,0,0,0
+1552,CIRCUNVALACION & RIO CLARO,Macrozona Centro / Casco Histórico,1,0,0,0
+1553,CIRCUNVALACION NORTE,Macrozona Norte / Acceso Lircay,1,0,0,0
+1554,CIRCUNVALACION ORIENTE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1555,COSTANERA,Macrozona Centro / Casco Histórico,1,0,0,0
+1556,COSTANERA PONIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1557,EL ARENAL & MONSEÑOR MANUEL LARRAIN,Macrozona Surponiente / Av. Colín,1,0,0,0
+1558,EL ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1559,ESTACIONAMIENTO LIDER EXPRES,Macrozona Centro / Casco Histórico,1,0,0,0
+1560,ESTACIONAMIENTO SUBT MALL PLAZA MAULE,Macrozona Suroriente / Las Rastras,1,0,0,0
+1561,ESTACIONAMIENTO SUPERME3RCADO JUM BO LAS RASTRAS,Macrozona Suroriente / Las Rastras,1,0,0,0
+1562,ESTACIONAMIENTO SUPERMERCADO JUMBO LAS RASTRAS,Macrozona Suroriente / Las Rastras,1,0,0,0
+1563,ESTACIONAMIENTO SUPERMERCADO LIDER LAS RASTRAS,Macrozona Suroriente / Las Rastras,1,0,0,0
+1564,ESTACIONAMIENTOS COLEGIO LAS RASTRAS,Macrozona Suroriente / Las Rastras,1,0,0,0
+1565,ESTACIONAMIENTOS SAN MIGUEL CENTER,Macrozona Suroriente / Las Rastras,1,0,0,0
+1566,ESTACIONAMIENTOS SERVICENTRO COPEC LIRCAY,Macrozona Norte / Acceso Lircay,1,0,0,0
+1567,ESTACIONAMIENTOS SUPERMERCADO CUGAT,Macrozona Norte / Acceso Lircay,1,0,0,0
+1568,ESTACIONAMIEWNTOS SAN MIGUEL CENTER,Macrozona Suroriente / Las Rastras,1,0,0,0
+1569,HUILLIBORGOA & LIRCAY,Macrozona Centro / Casco Histórico,1,0,0,0
+1570,HUILQUILEMU SUR,Macrozona Centro / Casco Histórico,1,0,0,0
+1571,LAS ARAUCARIAS & LOS AVELLANOS,Macrozona Surponiente / Av. Colín,1,0,0,0
+1572,LAS TINAJAS,Macrozona Surponiente / Av. Colín,1,0,0,0
+1573,LIBERTAD,Macrozona Centro / Casco Histórico,1,0,0,0
+1574,LOS ARAMOS,Macrozona Surponiente / Av. Colín,1,0,0,0
+1575,LOS AVELLANOS & LOS PERALES,Macrozona Surponiente / Av. Colín,1,0,0,0
+1576,O'HIGGINS,Macrozona Surponiente / Av. Colín,1,0,0,0
+1577,OCHO SUR & SALVADOR ALLENDE,Macrozona Centro / Casco Histórico,1,0,0,0
+1578,PARQUE INDUSTRIAL,Macrozona Norte / Acceso Lircay,1,0,0,0
+1579,PUENTE RIO CLARO NUEVO,Macrozona Surponiente / Av. Colín,1,0,0,0
+1580,QUINCE ORIENTE,Macrozona Centro / Casco Histórico,1,0,0,0
+1581,RAMADILLA DE LIRCAY,Macrozona Suroriente / Las Rastras,1,0,0,0
+1582,SUPERMERCADO LIDER LAS RASTRAS,Macrozona Suroriente / Las Rastras,1,0,0,0

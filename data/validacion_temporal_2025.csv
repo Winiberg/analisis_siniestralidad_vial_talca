@@ -1,6 +1,5 @@
-Radio_Cobertura_m,Siniestros_2025_Capturados,Total_Siniestros_2025,Tasa_Acierto_Siniestros_Pct,Tasa_Acierto_ISA_Pct
-350,200,1294,15.5,15.6
-500,402,1294,31.1,33.4
-650,614,1294,47.4,47.8
-800,836,1294,64.6,64.9
-1000,1034,1294,79.9,78.7
+Radio_Cobertura_m,Siniestros_2025_Capturados_%,ISA_2025_Capturado_%,Linea_Base_Azar_Media_%,Linea_Base_Azar_P95_%,Cota_Superior_2025_%
+650,28.4,25.3,24.0,33.3,29.3
+850,47.6,45.4,35.3,47.1,44.4
+1000,61.1,61.6,42.9,56.6,60.0
+1200,75.9,77.7,52.7,67.1,77.1
